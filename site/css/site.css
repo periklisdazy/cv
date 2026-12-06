@@ -6,7 +6,10 @@
 /* ---------------------------------------------------------------- fonts
  * Self-hosted, under the SIL Open Font License (fonts/LICENSE-*.txt). Each family is composed by
  * unicode range: Anton and DM Sans draw Latin, and their Greek-capable companions, Fira Sans
- * Extra Condensed and Commissioner, draw Greek in the same place.
+ * Extra Condensed and Commissioner, draw Greek in the same place. The faces of one style must
+ * share the same weight and style descriptors: a browser composes only faces whose descriptors
+ * match, and would draw the Greek in a system font otherwise. Commissioner has no italic, but a
+ * slant axis, which its italic face leans on.
  */
 @font-face {
   font-family: "CV Display";
@@ -67,9 +70,17 @@
 @font-face {
   font-family: "CV Text";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 100 1000;
   font-display: swap;
-  src: url("../fonts/commissioner-greek-wght-normal.woff2") format("woff2");
+  src: url("../fonts/commissioner-greek-slnt-normal.woff2") format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: "CV Text";
+  font-style: italic;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("../fonts/commissioner-greek-slnt-normal.woff2") format("woff2");
   unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 
@@ -1633,8 +1644,10 @@ html[data-lang="de"] .i18n > [data-lang="de"] {
     gap: 8mm;
   }
 
+  /* Spacing kept tight enough that every profile prints on two pages with room to spare: text
+   * runs a little wider on some systems than on others, and a row never breaks across pages. */
   .block + .block {
-    margin-top: 6mm;
+    margin-top: 5mm;
   }
 
   .block__title {
@@ -1642,12 +1655,12 @@ html[data-lang="de"] .i18n > [data-lang="de"] {
   }
 
   .log__row {
-    padding-block: 1.9mm 2.1mm;
+    padding-block: 1.4mm 1.6mm;
   }
 
   .list > li,
   .links__item {
-    padding-block: 1.2mm;
+    padding-block: 1mm;
   }
 
   .log__points li + li {
