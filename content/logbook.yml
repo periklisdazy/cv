@@ -25,6 +25,21 @@
 # The map finds each itinerary in logbook-places.yml: a new itinerary goes there too, with its
 # ports. The build says so, with the line to look at, when one is missing.
 
+- dates: 2026-12
+  boat: Pargass
+  model: Deouf 43.4
+  rig: sloop
+  role: skipper
+  crew: 5
+  miles: 140
+  days: 7
+  nightHours: 0
+  maxGust: 25
+  seaState: slight
+  itinerary: La Rochelle - Cabo Verde
+  purpose: travelling
+  rya: Cruising Instructor
+
 - dates: 2026-11
   boat: Kalamaki
   model: Cyclades 43.4
@@ -93,7 +108,7 @@
   nightHours: 74
   maxGust: 35
   seaState: moderate
-  itinerary: Azores - Gibraltar
+  itinerary: Terceira, Azores - Gibraltar
   purpose: delivery
   rya: Yachtmaster Ocean Oral
 
