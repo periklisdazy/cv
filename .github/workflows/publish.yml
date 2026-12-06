@@ -1,0 +1,54 @@
+# Builds the site from content/ and site/, checks it, and publishes it on GitHub Pages.
+#
+# On every push to master: if the build finds a problem in content/, or a profile no longer prints
+# on two A4 pages, nothing is published and the site stays as it was; the run's log says what to
+# fix. A pull request is built and checked the same way, without being published. "Run workflow"
+# on the Actions tab publishes master again by hand.
+name: Publish
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One publication at a time; a newer push waits for the one in progress.
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check the content and build the site
+        run: npm run build
+      - name: Install the browser of the print check
+        run: npx playwright install --with-deps chromium
+      - name: Check every profile in every language, on screen and in print
+        run: npm run check
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,2 +1,6 @@
 node_modules/
 tests/report/
+# Written by npm run build.
+dist/
+# Sea routes kept between builds.
+.cache/

@@ -62,10 +62,10 @@
       value.forEach((item, index) => warnMissingTranslations(item, `${path}[${index}]`));
     } else if (isTranslation(value)) {
       const missing = languageCodes.filter((code) => typeof value[code] !== "string");
-      if (missing.length > 0) console.warn(`data.js: ${path} has no ${missing.join(", ")} text`);
+      if (missing.length > 0) console.warn(`content: ${path} has no ${missing.join(", ")} text`);
     } else if (value !== null && typeof value === "object") {
       if ("originalLanguage" in value && !data.ui.sourceLanguages[value.originalLanguage]) {
-        console.warn(`data.js: ${path} is written in "${value.originalLanguage}", which ui.sourceLanguages does not name`);
+        console.warn(`content: ${path} is written in "${value.originalLanguage}", which ui.sourceLanguages does not name`);
       }
       for (const [key, child] of Object.entries(value)) warnMissingTranslations(child, path ? `${path}.${key}` : key);
     }
@@ -80,6 +80,11 @@
       if (name === "className") element.className = value;
       else if (name === "dataset") Object.assign(element.dataset, value);
       else element.setAttribute(name, value === true ? "" : String(value));
+    }
+    // A link to another site opens in a new tab, so that the CV stays open behind it.
+    if (tag === "a" && /^https?:/.test(element.getAttribute("href") || "")) {
+      element.target = "_blank";
+      element.rel = "noopener";
     }
     for (const child of children.flat(Infinity)) {
       if (child === null || child === undefined || child === false || child === "") continue;
@@ -222,7 +227,7 @@
     return value !== null && typeof value === "object" && Boolean(value.logbook);
   }
 
-  /** A count of the logbook, as data.js describes it. */
+  /** A count of the logbook, as README.md describes it. */
   function logbookCount({ logbook: key, where = {}, per = 1, roundTo }) {
     const passages = logbook.passages.filter((passage) => Object.entries(where).every(([field, value]) => passage[field] === value));
     const count = logbookTotal(passages, key) / per;
@@ -249,7 +254,14 @@
       block.rows.map((row) => {
         const org = row.org && row.href ? h("a", { href: t(row.href) }, t(row.org)) : t(row.org);
         const title = row.orgInTitle && org ? [t(row.title), ", ", org] : t(row.title);
-        const where = [row.orgInTitle ? null : org, t(row.place)].filter(Boolean).map((part, index) => [index > 0 ? ", " : "", part]);
+        // Under the title, the org and the place: on one line, or each on its own.
+        const orgLine = row.orgInTitle ? null : org;
+        const place = t(row.place);
+        const where = block.placeOnOwnLine
+          ? [orgLine && h("p", { className: "log__where" }, orgLine), place && h("p", { className: "log__where log__where--place" }, place)]
+          : orgLine || place
+            ? h("p", { className: "log__where" }, [orgLine, place].filter(Boolean).map((part, index) => [index > 0 ? ", " : "", part]))
+            : null;
         return h(
           "li",
           { className: "log__row" },
@@ -258,7 +270,7 @@
             "div",
             { className: "log__what" },
             h("p", { className: "log__title" }, title),
-            where.length ? h("p", { className: "log__where" }, where) : null,
+            where,
             row.detail ? h("p", { className: "log__detail" }, t(row.detail)) : null,
             row.points ? h("ul", { className: "log__points" }, row.points.map((point) => h("li", null, t(point)))) : null
           ),
@@ -266,6 +278,11 @@
         );
       })
     );
+  }
+
+  /** A label whose *words between asterisks* are set in italics, as the title of a work is. */
+  function emphasised(text) {
+    return text.split(/\*([^*]+)\*/).map((part, index) => (index % 2 === 1 ? h("em", null, part) : part));
   }
 
   /**
@@ -277,7 +294,7 @@
       "ul",
       { className },
       items.map((item) => {
-        const label = h("a", { className: "links__link", href: t(item.links ? item.links[0].href : item.href) }, t(item.label));
+        const label = h("a", { className: "links__link", href: t(item.links ? item.links[0].href : item.href) }, emphasised(t(item.label)));
         const detail = item.links
           ? h("span", { className: "links__detail" }, item.links.map((link, index) => [index > 0 ? ", " : "", h("a", { href: t(link.href) }, t(link.name))]))
           : item.detail
@@ -595,7 +612,7 @@
   }
 
   /**
-   * The logbook of js/logbook.js: an intro with its totals, the map, and every passage in a table
+   * The logbook of js/logbook.js, built from content/logbook.csv: an intro with its totals, the map, and every passage in a table
    * folded under it, newest first and grouped by year. The summary sits above the table, so that
    * opening it only adds content below the clicked line.
    */
@@ -653,7 +670,7 @@
 
   function renderBlock(block) {
     const render = BLOCK_RENDERERS[block.type];
-    if (!render) throw new Error(`Unknown block type "${block.type}" in data.js`);
+    if (!render) throw new Error(`Unknown block type "${block.type}" in the content`);
     return h("section", { className: `block block--${block.type}` }, h("h3", { className: "block__title" }, t(block.title)), render(block));
   }
 

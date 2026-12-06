@@ -1,0 +1,393 @@
+# The Engineering tab. README.md describes every block and field.
+
+label:
+  en: Engineering
+  fr: Ingénierie
+  el: Μηχανική
+  es: Ingeniería
+  de: Technik
+signal:
+  en: ENGINEER
+  fr: INGENIEUR
+  el: ENGINEER
+  es: INGENIERO
+  de: INGENIEUR
+headline:
+  en: Engineer, École Centrale de Lyon
+  fr: Ingénieur de l’École Centrale de Lyon
+  el: Μηχανικός, απόφοιτος της École Centrale de Lyon
+  es: Ingeniero por la École Centrale de Lyon
+  de: Ingenieur der École Centrale de Lyon
+standfirst:
+  en: "Ten years in industry, most of them in aerospace: engine programme management and flight data analysis for Airbus, ground systems for Astrium, turbine blade production for SNECMA."
+  fr: "Dix ans dans l’industrie, surtout l’aéronautique et le spatial : gestion de programme moteurs et analyse de données de vol pour Airbus, moyens sol pour Astrium, production d’aubes de turbine pour SNECMA."
+  el: "Δέκα χρόνια στη βιομηχανία, κυρίως στην αεροδιαστημική: διαχείριση προγράμματος κινητήρων και ανάλυση δεδομένων πτήσης για την Airbus, επίγεια συστήματα για την Astrium, παραγωγή πτερυγίων στροβίλου για τη SNECMA."
+  es: "Diez años en la industria, sobre todo aeroespacial: gestión de programa de motores y análisis de datos de vuelo para Airbus, segmento terreno para Astrium, producción de álabes de turbina para SNECMA."
+  de: "Zehn Jahre in der Industrie, überwiegend in der Luft- und Raumfahrt: Triebwerks-Programmmanagement und Flugdatenanalyse für Airbus, Bodensysteme für Astrium, Fertigung von Turbinenschaufeln für SNECMA."
+figures:
+  - value: "10"
+    label:
+      en: years as an engineer, 2004–2014
+      fr: ans d’ingénierie, 2004–2014
+      el: χρόνια ως μηχανικός, 2004–2014
+      es: años como ingeniero, 2004–2014
+      de: Jahre als Ingenieur, 2004–2014
+  - value: 7+
+    label:
+      en: "years in aerospace: Airbus, Astrium, SNECMA"
+      fr: "ans dans l’aéronautique et le spatial : Airbus, Astrium, SNECMA"
+      el: "χρόνια στην αεροδιαστημική: Airbus, Astrium, SNECMA"
+      es: "años en el sector aeroespacial: Airbus, Astrium, SNECMA"
+      de: "Jahre in der Luft- und Raumfahrt: Airbus, Astrium, SNECMA"
+  - value: "4"
+    label:
+      en: "sectors: aviation, space, trucks, construction"
+      fr: "secteurs : aéronautique, spatial, poids lourds, BTP"
+      el: "κλάδοι: αεροπορία, διάστημα, φορτηγά, κατασκευές"
+      es: "sectores: aviación, espacio, camiones, construcción"
+      de: "Branchen: Luftfahrt, Raumfahrt, Lkw, Bau"
+main:
+  - type: log
+    title:
+      en: Career
+      fr: Parcours
+      el: Επαγγελματική πορεία
+      es: Trayectoria
+      de: Werdegang
+    rows:
+      - when: 2012–2014
+        title:
+          en: Programme engineer, A320ceo propulsion
+          fr: Ingénieur programme, propulsion A320ceo
+          el: Μηχανικός προγράμματος, πρόωση A320ceo
+          es: Ingeniero de programa, propulsión A320ceo
+          de: Programmingenieur, Antrieb A320ceo
+        org:
+          en: Aéroconseil, for Airbus
+          fr: Aéroconseil, pour Airbus
+          el: Aéroconseil, για την Airbus
+          es: Aéroconseil, para Airbus
+          de: Aéroconseil, für Airbus
+        place:
+          en: Toulouse
+          fr: Toulouse
+          el: Τουλούζη
+          es: Toulouse
+          de: Toulouse
+        detail:
+          en: In the chief engineer’s team
+          fr: Au sein de l’équipe de l’ingénieur en chef
+          el: Στην ομάδα του αρχιμηχανικού
+          es: En el equipo del ingeniero jefe
+          de: Im Team des Chefingenieurs
+        points:
+          - en: Project management of modifications to the CFM56, IAE V2500 and PW6000 engines
+            fr: Gestion de projet des modifications des moteurs CFM56, IAE V2500 et PW6000
+            el: Διαχείριση έργων τροποποιήσεων των κινητήρων CFM56, IAE V2500 και PW6000
+            es: Gestión de proyectos de modificaciones de los motores CFM56, IAE V2500 y PW6000
+            de: Projektmanagement von Änderungen an den Triebwerken CFM56, IAE V2500 und PW6000
+          - en: Interface between design office, laboratory, flight tests, MAP, procurement, configuration management and customer support
+            fr: Interface entre bureau d’études, laboratoire, essais en vol, MAP, achats, gestion de configuration et support client
+            el: Διασύνδεση γραφείου μελετών, εργαστηρίου, δοκιμών πτήσης, MAP, προμηθειών, διαχείρισης διαμόρφωσης και υποστήριξης πελατών
+            es: Interfaz entre oficina técnica, laboratorio, ensayos en vuelo, MAP, compras, gestión de la configuración y soporte al cliente
+            de: Schnittstelle zwischen Konstruktion, Labor, Flugversuch, MAP, Einkauf, Konfigurationsmanagement und Kundensupport
+          - en: Organised and coordinated certification flight test campaigns
+            fr: Organisation et coordination de campagnes d’essais en vol de certification
+            el: Οργάνωση και συντονισμός εκστρατειών δοκιμών πτήσης πιστοποίησης
+            es: Organización y coordinación de campañas de ensayos en vuelo de certificación
+            de: Organisation und Koordination von Zertifizierungs-Flugversuchskampagnen
+      - when: 2009–2012
+        title:
+          en: Flight data and incident analysis engineer
+          fr: Ingénieur analyses opérations aériennes et incidents
+          el: Μηχανικός ανάλυσης δεδομένων πτήσης και συμβάντων
+          es: Ingeniero de análisis de datos de vuelo e incidentes
+          de: Ingenieur für Flugdaten- und Vorfallanalyse
+        org:
+          en: Safran Engineering Services, for Airbus
+          fr: Safran Engineering Services, pour Airbus
+          el: Safran Engineering Services, για την Airbus
+          es: Safran Engineering Services, para Airbus
+          de: Safran Engineering Services, für Airbus
+        place:
+          en: Toulouse
+          fr: Toulouse
+          el: Τουλούζη
+          es: Toulouse
+          de: Toulouse
+        detail:
+          en: Customer support, design office and flight tests
+          fr: Support au service clients, bureau d’études et essais
+          el: Υποστήριξη πελατών, γραφείο μελετών και δοκιμές πτήσης
+          es: Soporte al cliente, oficina técnica y ensayos en vuelo
+          de: Kundensupport, Konstruktionsbüro und Flugversuche
+        points:
+          - en: "Mined flight data recorder data: algorithms, statistics, data mining"
+            fr: "Exploration de données d’enregistreurs de vol : algorithmique, statistique, data mining"
+            el: "Αξιοποίηση δεδομένων καταγραφικών πτήσης: αλγόριθμοι, στατιστική, εξόρυξη δεδομένων"
+            es: "Explotación de datos de registradores de vuelo: algoritmia, estadística, minería de datos"
+            de: "Auswertung von Flugschreiberdaten: Algorithmen, Statistik, Data Mining"
+          - en: Project leader, “Fatigue and Mission Profile”
+            fr: Chef de projet « Fatigue et profil de mission »
+            el: Υπεύθυνος έργου «Κόπωση και προφίλ αποστολής»
+            es: Jefe de proyecto «Fatiga y perfil de misión»
+            de: Projektleiter „Ermüdung und Missionsprofil“
+          - en: Specified, built and tested software tools for project tracking and data analysis
+            fr: Spécification, création et test d’outils informatiques de suivi de projet et d’analyse de données
+            el: Προδιαγραφή, ανάπτυξη και δοκιμή εργαλείων λογισμικού για παρακολούθηση έργων και ανάλυση δεδομένων
+            es: Especificación, desarrollo y prueba de herramientas informáticas de seguimiento de proyectos y análisis de datos
+            de: Spezifikation, Entwicklung und Test von Software für Projektverfolgung und Datenanalyse
+          - en: "Multi-ATA incident analysis, ATA 28 referent: decoded and validated flight data from airline and production aircraft"
+            fr: "Analyse d’incidents multi-ATA, référent ATA 28 : décodage et validation de données d’enregistreurs de vols commerciaux et de production"
+            el: "Ανάλυση συμβάντων σε πολλά κεφάλαια ATA, υπεύθυνος ATA 28: αποκωδικοποίηση και επικύρωση δεδομένων εμπορικών πτήσεων και πτήσεων παραγωγής"
+            es: "Análisis de incidentes multi-ATA, referente ATA 28: decodificación y validación de datos de vuelos comerciales y de producción"
+            de: "Vorfallanalyse über mehrere ATA-Kapitel, Referent ATA 28: Dekodierung und Validierung von Flugdaten aus Linien- und Produktionsflügen"
+          - en: Investigated incidents with design office, laboratory and test specialists
+            fr: Analyse d’incidents avec les spécialistes du bureau d’études, du laboratoire et des essais
+            el: Διερεύνηση συμβάντων με ειδικούς του γραφείου μελετών, του εργαστηρίου και των δοκιμών
+            es: Investigación de incidentes con especialistas de oficina técnica, laboratorio y ensayos
+            de: Vorfalluntersuchung mit Fachleuten aus Konstruktion, Labor und Versuch
+      - when: 2008–2009
+        title:
+          en: Integrated logistics support and dependability consultant
+          fr: Ingénieur consultant en soutien logistique intégré et sûreté de fonctionnement
+          el: Σύμβουλος μηχανικός ολοκληρωμένης εφοδιαστικής υποστήριξης και αξιοπιστίας
+          es: Ingeniero consultor en apoyo logístico integrado y fiabilidad
+          de: Beratender Ingenieur für integrierte logistische Unterstützung und Zuverlässigkeit
+        org:
+          en: LGM, for Astrium
+          fr: LGM, pour Astrium
+          el: LGM, για την Astrium
+          es: LGM, para Astrium
+          de: LGM, für Astrium
+        place:
+          en: Toulouse
+          fr: Toulouse
+          el: Τουλούζη
+          es: Toulouse
+          de: Toulouse
+        detail:
+          en: Deployment of the TELCOMARSAT ground segment
+          fr: Déploiement des moyens au sol TELCOMARSAT
+          el: Ανάπτυξη του επίγειου τμήματος TELCOMARSAT
+          es: Despliegue del segmento terreno TELCOMARSAT
+          de: Aufbau des TELCOMARSAT-Bodensegments
+        points:
+          - en: Functional analysis (SADT) and FMECA of a reference ground station
+            fr: Étude fonctionnelle (SADT) et AMDEC d’une station sol type
+            el: Λειτουργική ανάλυση (SADT) και FMECA ενός τυπικού επίγειου σταθμού
+            es: Análisis funcional (SADT) y AMFEC de una estación terrena tipo
+            de: Funktionsanalyse (SADT) und FMEA einer typischen Bodenstation
+          - en: Wrote and validated the user documentation
+            fr: Rédaction et validation de la documentation utilisateur
+            el: Σύνταξη και επικύρωση της τεκμηρίωσης χρήστη
+            es: Redacción y validación de la documentación de usuario
+            de: Erstellung und Prüfung der Benutzerdokumentation
+          - en: Wrote the training and maintenance plans and materials
+            fr: Rédaction des plans et supports de formation et de maintenance
+            el: Σύνταξη σχεδίων και υλικού εκπαίδευσης και συντήρησης
+            es: Redacción de los planes y materiales de formación y mantenimiento
+            de: Erstellung der Schulungs- und Wartungspläne und -unterlagen
+      - when: 2007–2008
+        title:
+          en: Production support engineer
+          fr: Ingénieur support production
+          el: Μηχανικός υποστήριξης παραγωγής
+          es: Ingeniero de soporte a producción
+          de: Ingenieur Produktionsunterstützung
+        org:
+          en: SNECMA, turbine blade centre
+          fr: SNECMA, CEI Aubes de turbines
+          el: SNECMA, κέντρο πτερυγίων στροβίλου
+          es: SNECMA, centro de álabes de turbina
+          de: SNECMA, Kompetenzzentrum Turbinenschaufeln
+        place: Gennevilliers
+        detail:
+          en: Interface between design office, quality, production and purchasing
+          fr: Interface entre bureau d’études, qualité, production et achats
+          el: Διασύνδεση γραφείου μελετών, ποιότητας, παραγωγής και προμηθειών
+          es: Interfaz entre oficina técnica, calidad, producción y compras
+          de: Schnittstelle zwischen Konstruktion, Qualität, Produktion und Einkauf
+        points:
+          - en: Technical lead for non-conformities from external production
+            fr: Responsable technique, sanction des non-conformités de la production externe
+            el: Τεχνικός υπεύθυνος για τις μη συμμορφώσεις της εξωτερικής παραγωγής
+            es: Responsable técnico de las no conformidades de la producción externa
+            de: Technisch verantwortlich für Abweichungen aus der Fremdfertigung
+          - en: Technical lead for industrialising rotor blades, nozzle guide vanes and components
+            fr: Responsable technique, industrialisation d’aubes mobiles, de distributeurs et de composants
+            el: Τεχνικός υπεύθυνος για την εκβιομηχάνιση κινητών πτερυγίων, ακροφυσίων και εξαρτημάτων
+            es: Responsable técnico de la industrialización de álabes móviles, distribuidores y componentes
+            de: Technisch verantwortlich für die Industrialisierung von Laufschaufeln, Leitapparaten und Bauteilen
+          - en: Lessons learned, drawing reviews and continuous improvement of blade design
+            fr: Retour d’expérience, revues de liasses et amélioration continue de la définition des aubes
+            el: Αξιοποίηση εμπειρίας, έλεγχοι σχεδίων και συνεχής βελτίωση του σχεδιασμού των πτερυγίων
+            es: Retorno de experiencia, revisión de planos y mejora continua de la definición de los álabes
+            de: Erfahrungsrückfluss, Zeichnungsprüfungen und kontinuierliche Verbesserung der Schaufeldefinition
+      - when: 2006–2007
+        title:
+          en: Equipment engineer
+          fr: Ingénieur matériel
+          el: Μηχανικός εξοπλισμού
+          es: Ingeniero de equipos
+          de: Ingenieur Betriebsmittel
+        org:
+          en: Sept Résine, a Eurovia subsidiary
+          fr: Sept Résine, filiale d’Eurovia
+          el: Sept Résine, θυγατρική της Eurovia
+          es: Sept Résine, filial de Eurovia
+          de: Sept Résine, Tochter von Eurovia
+        place: Gennevilliers
+        detail:
+          en: Developing tools to apply resin floor coatings
+          fr: Développement d’outils d’application de résines pour revêtements de sols
+          el: Ανάπτυξη εργαλείων εφαρμογής ρητινών για επιστρώσεις δαπέδων
+          es: Desarrollo de herramientas para aplicar resinas en revestimientos de suelos
+          de: Entwicklung von Werkzeugen zum Auftragen von Harzbodenbeschichtungen
+        points:
+          - en: "Study on mechanising the work: tools, methods and related risks"
+            fr: "Étude sur la mécanisation des travaux : outils, méthodes et risques associés"
+            el: "Μελέτη μηχανοποίησης των εργασιών: εργαλεία, μέθοδοι και σχετικοί κίνδυνοι"
+            es: "Estudio sobre la mecanización de los trabajos: herramientas, métodos y riesgos asociados"
+            de: "Studie zur Mechanisierung der Arbeiten: Werkzeuge, Methoden und Risiken"
+          - en: Functional and technical specifications
+            fr: Cahiers des charges fonctionnels et techniques
+            el: Λειτουργικές και τεχνικές προδιαγραφές
+            es: Pliegos de condiciones funcionales y técnicos
+            de: Lasten- und Pflichtenhefte
+          - en: Costing and prototyping with industrial suppliers
+            fr: Chiffrage et prototypage avec des fournisseurs industriels
+            el: Κοστολόγηση και κατασκευή πρωτοτύπων με βιομηχανικούς προμηθευτές
+            es: Presupuestos y prototipos con proveedores industriales
+            de: Kalkulation und Prototypenbau mit Industriezulieferern
+      - when: 2004–2005
+        title:
+          en: Geometry and tolerance engineer, cab design office
+          fr: Ingénieur calcul géométrie, support au BE cabines
+          el: Μηχανικός γεωμετρίας και ανοχών, γραφείο μελετών καμπίνας
+          es: Ingeniero de geometría y tolerancias, oficina técnica de cabinas
+          de: Ingenieur Geometrie und Toleranzen, Fahrerhaus-Konstruktion
+        org: Renault Trucks / Volvo Trucks
+        place:
+          en: Lyon and Gothenburg
+          fr: Lyon et Göteborg
+          el: Λυών και Γκέτεμποργκ
+          es: Lyon y Gotemburgo
+          de: Lyon und Göteborg
+        detail:
+          en: "Gap year: 3 months in Lyon, 8 in Gothenburg"
+          fr: "Année de césure : 3 mois à Lyon, 8 à Göteborg"
+          el: "Έτος πρακτικής: 3 μήνες στη Λυών, 8 στο Γκέτεμποργκ"
+          es: "Año de prácticas: 3 meses en Lyon, 8 en Gotemburgo"
+          de: "Praxisjahr: 3 Monate in Lyon, 8 in Göteborg"
+        points:
+          - en: Analysed and calculated assembly tolerances
+            fr: Analyse et calcul de tolérances d’assemblage
+            el: Ανάλυση και υπολογισμός ανοχών συναρμολόγησης
+            es: Análisis y cálculo de tolerancias de ensamblaje
+            de: Analyse und Berechnung von Montagetoleranzen
+          - en: Developed a working process compatible with Enovia and Catia V5
+            fr: Développement d’un processus de travail compatible avec Enovia et Catia V5
+            el: Ανάπτυξη διαδικασίας εργασίας συμβατής με Enovia και Catia V5
+            es: Desarrollo de un proceso de trabajo compatible con Enovia y Catia V5
+            de: Entwicklung eines mit Enovia und Catia V5 kompatiblen Arbeitsprozesses
+aside:
+  - type: list
+    title:
+      en: Education
+      fr: Formation
+      el: Σπουδές
+      es: Formación
+      de: Ausbildung
+    items:
+      - en: École Centrale de Lyon, general engineering degree (Master’s level), Industrial Engineering track, 2002–2006
+        fr: École Centrale de Lyon, diplôme d’ingénieur généraliste, filière génie industriel, 2002–2006
+        el: École Centrale de Lyon, δίπλωμα μηχανικού (επιπέδου Master), κατεύθυνση βιομηχανικής μηχανικής, 2002–2006
+        es: École Centrale de Lyon, título de ingeniero generalista (nivel máster), especialidad en ingeniería industrial, 2002–2006
+        de: École Centrale de Lyon, Diplom-Ingenieur (Masterniveau), Fachrichtung Industrial Engineering, 2002–2006
+      - en: Lycée Chaptal, Paris, preparatory classes for the engineering schools (PT*), 2000–2002
+        fr: Lycée Chaptal, Paris, classes préparatoires aux grandes écoles, filière PT*, 2000–2002
+        el: Lycée Chaptal, Παρίσι, προπαρασκευαστικές τάξεις για τις σχολές μηχανικών (PT*), 2000–2002
+        es: Lycée Chaptal, París, clases preparatorias para las escuelas de ingeniería (PT*), 2000–2002
+        de: Lycée Chaptal, Paris, Vorbereitungsklassen für die Ingenieurhochschulen (PT*), 2000–2002
+      - en: Scientific baccalauréat with highest honours, 2000
+        fr: Baccalauréat scientifique, mention très bien, 2000
+        el: Επιστημονικό baccalauréat με άριστα, 2000
+        es: Bachillerato científico con mención sobresaliente, 2000
+        de: Wissenschaftliches Abitur (Baccalauréat S) mit Auszeichnung, 2000
+  - type: list
+    title:
+      en: Further training
+      fr: Formations complémentaires
+      el: Πρόσθετη εκπαίδευση
+      es: Formación complementaria
+      de: Weiterbildung
+    items:
+      - en: Airbus training, configuration management tools ICC and ACC, 2013
+        fr: Formation Airbus aux outils de gestion de configuration ICC et ACC, 2013
+        el: Εκπαίδευση Airbus στα εργαλεία διαχείρισης διαμόρφωσης ICC και ACC, 2013
+        es: Formación Airbus en las herramientas de gestión de la configuración ICC y ACC, 2013
+        de: Airbus-Schulung zu den Konfigurationsmanagement-Werkzeugen ICC und ACC, 2013
+      - en: Airbus training, ATA 24, 28, 31 and 7x, 2010
+        fr: Formations Airbus ATA 24, 28, 31 et 7x, 2010
+        el: Εκπαίδευση Airbus, ATA 24, 28, 31 και 7x, 2010
+        es: Formación Airbus, ATA 24, 28, 31 y 7x, 2010
+        de: Airbus-Schulungen ATA 24, 28, 31 und 7x, 2010
+      - en: Catia V5, advanced course, 2008
+        fr: Catia V5, perfectionnement, 2008
+        el: Catia V5, προχωρημένο επίπεδο, 2008
+        es: Catia V5, curso avanzado, 2008
+        de: Catia V5, Aufbaukurs, 2008
+      - en: Swedish course, Gothenburg, 2005
+        fr: Cours de suédois, Université populaire de Göteborg, 2005
+        el: Μαθήματα σουηδικών, Γκέτεμποργκ, 2005
+        es: Curso de sueco, Gotemburgo, 2005
+        de: Schwedischkurs, Göteborg, 2005
+      - en: Language stay, Bauman Moscow State Technical University, 2004
+        fr: Séjour linguistique, Université technique d’État Bauman, Moscou, 2004
+        el: Γλωσσικό πρόγραμμα, Κρατικό Τεχνικό Πανεπιστήμιο Bauman, Μόσχα, 2004
+        es: Estancia lingüística, Universidad Técnica Estatal Bauman, Moscú, 2004
+        de: Sprachaufenthalt, Staatliche Technische Universität Bauman, Moskau, 2004
+  - type: list
+    title:
+      en: Tools
+      fr: Outils
+      el: Εργαλεία
+      es: Herramientas
+      de: Werkzeuge
+    items:
+      - en: "CAD: Catia V5, SolidWorks, AutoCAD, Mecamaster"
+        fr: "CAO : Catia V5, SolidWorks, AutoCAD, Mecamaster"
+        el: "CAD: Catia V5, SolidWorks, AutoCAD, Mecamaster"
+        es: "CAD: Catia V5, SolidWorks, AutoCAD, Mecamaster"
+        de: "CAD: Catia V5, SolidWorks, AutoCAD, Mecamaster"
+      - en: "PDM / PLM: Enovia, Product Manager"
+        fr: "PDM / PLM : Enovia, Product Manager"
+        el: "PDM / PLM: Enovia, Product Manager"
+        es: "PDM / PLM: Enovia, Product Manager"
+        de: "PDM / PLM: Enovia, Product Manager"
+      - en: "Configuration management: ICC, ACC"
+        fr: "Gestion de configuration : ICC, ACC"
+        el: "Διαχείριση διαμόρφωσης: ICC, ACC"
+        es: "Gestión de la configuración: ICC, ACC"
+        de: "Konfigurationsmanagement: ICC, ACC"
+      - en: "Flight data (FDA, FDM, FOQA): Airfase, FDOAT, FlightScape, Visage"
+        fr: "Données de vol (FDA, FDM, FOQA) : Airfase, FDOAT, FlightScape, Visage"
+        el: "Δεδομένα πτήσης (FDA, FDM, FOQA): Airfase, FDOAT, FlightScape, Visage"
+        es: "Datos de vuelo (FDA, FDM, FOQA): Airfase, FDOAT, FlightScape, Visage"
+        de: "Flugdaten (FDA, FDM, FOQA): Airfase, FDOAT, FlightScape, Visage"
+      - en: "Programming: C#, Matlab, R"
+        fr: "Langages : C#, Matlab, R"
+        el: "Προγραμματισμός: C#, Matlab, R"
+        es: "Programación: C#, Matlab, R"
+        de: "Programmierung: C#, Matlab, R"
+      - en: "Database: SQL Server"
+        fr: "Base de données : SQL Server"
+        el: "Βάσεις δεδομένων: SQL Server"
+        es: "Bases de datos: SQL Server"
+        de: "Datenbank: SQL Server"
+      - en: "Office: Microsoft Office"
+        fr: "Bureautique : Microsoft Office"
+        el: "Γραφείο: Microsoft Office"
+        es: "Ofimática: Microsoft Office"
+        de: "Büro: Microsoft Office"

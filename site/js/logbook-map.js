@@ -2,7 +2,7 @@
  * The map of the logbook: every passage of js/logbook.js on a chart of the seas he sailed.
  *
  * A cruise, out of a home port and back, is a disc on that port whose area grows with its miles; a
- * passage is its route by sea, from port to port, as scripts/update-logbook.mjs worked it out. A
+ * passage is its route by sea, from port to port, as the build (scripts/lib/logbook.mjs) worked it out. A
  * passage leaves an open dot and arrives on a filled one, as web route maps mark a route's ends, so
  * that a port where one passage arrives and the next leaves shows a dot in a ring. Arrowheads along
  * its line show its way, as on the one-way tracks of nautical charts (INT 1, M5); they are larger
@@ -172,7 +172,7 @@
         worldCopyJump: false,
       });
       map.attributionControl.setPrefix(false);
-      map.attributionControl.addAttribution('<a href="https://leafletjs.com">Leaflet</a>, <a href="https://www.naturalearthdata.com">Natural Earth</a>');
+      map.attributionControl.addAttribution('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>, <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">Natural Earth</a>');
       map.on("focus", () => map.scrollWheelZoom.enable());
       map.on("blur", () => map.scrollWheelZoom.disable());
 

@@ -1,6 +1,6 @@
 /*
- * Sea routes of the logbook, for scripts/update-logbook.mjs: the track a yacht keeps from one point to
- * the next without touching the land of js/basemap.js, and how long it is.
+ * Sea routes of the logbook, for the build (scripts/lib/logbook.mjs): the track a yacht keeps from one point to
+ * the next without touching the land of site/js/basemap.js, and how long it is.
  *
  * Leaflet draws a route as straight lines on the Web Mercator projection, so every computation here
  * works on that projection too: a leg that clears the land here clears it on the map.

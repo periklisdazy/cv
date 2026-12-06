@@ -1699,6 +1699,17 @@ html[data-lang="de"] .i18n > [data-lang="de"] {
     break-after: avoid;
   }
 
+  /* A line of its own for the place of every music row would push the profile onto a third page:
+   * on paper the place follows the org on its line, after a middle dot. */
+  .log__where:has(+ .log__where--place),
+  .log__where + .log__where--place {
+    display: inline;
+  }
+
+  .log__where + .log__where--place::before {
+    content: " · ";
+  }
+
   /* A full-width band would push the longest profiles onto a third page: on paper the off-watch
    * text closes the aside instead, which always has room under it. */
   .off-watch {

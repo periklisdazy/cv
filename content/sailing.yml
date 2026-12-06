@@ -1,0 +1,801 @@
+# The Sailing tab. README.md describes every block and field.
+
+label:
+  en: Sailing
+  fr: Voile
+  el: Ιστιοπλοΐα
+  es: Navegación
+  de: Segeln
+signal:
+  en: SKIPPER
+  fr: SKIPPER
+  el: SKIPPER
+  es: PATRON
+  de: SKIPPER
+headline:
+  en: Multilingual skipper
+  fr: Skipper multilingue
+  el: Πολύγλωσσος σκίπερ
+  es: Patrón multilingüe
+  de: Mehrsprachiger Skipper
+standfirst:
+  en: RYA Cruising Instructor and Yachtmaster Ocean, commercially endorsed.
+  fr: RYA Cruising Instructor et Yachtmaster Ocean, avec mention commerciale.
+  el: RYA Cruising Instructor και Yachtmaster Ocean, με επαγγελματική επικύρωση.
+  es: RYA Cruising Instructor y Yachtmaster Ocean, con habilitación comercial.
+  de: RYA Cruising Instructor und Yachtmaster Ocean, mit gewerblicher Berechtigung.
+seeking:
+  en: "skipper positions: day, weekly and longer-term charters, and cultural or scientific projects."
+  fr: "des postes de skipper : charters à la journée, à la semaine ou plus longs, et projets culturels ou scientifiques."
+  el: "θέσεις σκίπερ: ημερήσιες, εβδομαδιαίες και μακροχρόνιες ναυλώσεις, καθώς και πολιτιστικά ή επιστημονικά προγράμματα."
+  es: "puestos de patrón: chárteres de un día, semanales o más largos, y proyectos culturales o científicos."
+  de: "Stellen als Skipper: Tages-, Wochen- und längere Charter sowie kulturelle oder wissenschaftliche Projekte."
+# Miles, days and charter weeks are counted from content/logbook.csv, so they follow the logbook.
+figures:
+  - value:
+      logbook: miles
+      roundTo: 100
+    label:
+      en: nautical miles sailed
+      fr: milles nautiques parcourus
+      el: ναυτικά μίλια
+      es: millas náuticas navegadas
+      de: Seemeilen gesegelt
+  - value:
+      logbook: days
+    label:
+      en: days at sea
+      fr: jours en mer
+      el: ημέρες στη θάλασσα
+      es: días en el mar
+      de: Tage auf See
+  - value: 28–62 ft
+    label:
+      en: yachts, mainly monohulls
+      fr: bateaux, surtout des monocoques
+      el: σκάφη, κυρίως μονόγαστρα
+      es: barcos, sobre todo monocascos
+      de: Yachten, meist Einrumpfboote
+  - value:
+      logbook: days
+      where:
+        role: skipper
+        purpose: charter
+      per: 7
+    label:
+      en: weeks skippering charters
+      fr: semaines de charter comme skipper
+      el: εβδομάδες ως σκίπερ σε ναυλώσεις
+      es: semanas como patrón de chárter
+      de: Wochen als Charterskipper
+main:
+  - type: log
+    title:
+      en: The route so far
+      fr: La route parcourue
+      el: Η πορεία μέχρι σήμερα
+      es: La ruta hasta hoy
+      de: Die bisherige Route
+    rows:
+      - when:
+          en: Sept 2026
+          fr: sept. 2026
+          el: Σεπτ. 2026
+          es: sept. 2026
+          de: Sept. 2026
+        title:
+          en: First mate
+          fr: Second
+          el: Ύπαρχος
+          es: Primer oficial
+          de: Erster Maat
+        detail:
+          en: Passage from the Azores to Gibraltar
+          fr: Convoyage des Açores à Gibraltar
+          el: Διάπλους από τις Αζόρες στο Γιβραλτάρ
+          es: Travesía de las Azores a Gibraltar
+          de: Überführung von den Azoren nach Gibraltar
+        duration:
+          en: 8 days
+          fr: 8 jours
+          el: 8 ημέρες
+          es: 8 días
+          de: 8 Tage
+      - when: 2023–2026
+        title:
+          en: Skipper, weekly charters
+          fr: Skipper, charters à la semaine
+          el: Σκίπερ, εβδομαδιαίες ναυλώσεις
+          es: Patrón, chárteres semanales
+          de: Skipper, Wochencharter
+        detail:
+          en: "Greece: Cyclades, Saronic Gulf and Ionian Sea"
+          fr: "Grèce : Cyclades, golfe Saronique et mer Ionienne"
+          el: "Ελλάδα: Κυκλάδες, Σαρωνικός και Ιόνιο"
+          es: "Grecia: Cícladas, golfo Sarónico y mar Jónico"
+          de: "Griechenland: Kykladen, Saronischer Golf und Ionisches Meer"
+        duration:
+          logbook: days
+          where:
+            role: skipper
+            purpose: charter
+          per: 7
+          unit:
+            one:
+              en: "{count} week"
+              fr: "{count} semaine"
+              el: "{count} εβδομάδα"
+              es: "{count} semana"
+              de: "{count} Woche"
+            other:
+              en: "{count} weeks"
+              fr: "{count} semaines"
+              el: "{count} εβδομάδες"
+              es: "{count} semanas"
+              de: "{count} Wochen"
+      - when: 2020, 2022
+        title:
+          en: Skipper
+          fr: Skipper
+          el: Σκίπερ
+          es: Patrón
+          de: Skipper
+        org: Seaclown Sailing Circus
+        href: https://seaclowncircus.wordpress.com/
+        orgInTitle: true
+        detail:
+          en: "Greece: Ionian Sea in 2020, Sporades in 2022"
+          fr: "Grèce : mer Ionienne en 2020, Sporades en 2022"
+          el: "Ελλάδα: Ιόνιο το 2020, Σποράδες το 2022"
+          es: "Grecia: mar Jónico en 2020, Espóradas en 2022"
+          de: "Griechenland: Ionisches Meer 2020, Sporaden 2022"
+        duration:
+          en: 13 weeks
+          fr: 13 semaines
+          el: 13 εβδομάδες
+          es: 13 semanas
+          de: 13 Wochen
+      - when: "2018"
+        title:
+          en: Flotilla skipper
+          fr: Skipper de flottille
+          el: Σκίπερ φλοτίλας
+          es: Patrón de flotilla
+          de: Flottillenskipper
+        org: Seafarer
+        href: https://seafarersailing.co.uk/flotillas/
+        orgInTitle: true
+        detail:
+          en: "Greece: Ionian Sea"
+          fr: "Grèce : mer Ionienne"
+          el: "Ελλάδα: Ιόνιο"
+          es: "Grecia: mar Jónico"
+          de: "Griechenland: Ionisches Meer"
+        duration:
+          en: 8 weeks
+          fr: 8 semaines
+          el: 8 εβδομάδες
+          es: 8 semanas
+          de: 8 Wochen
+      - when: "2016"
+        title:
+          en: Transatlantic crossing
+          fr: Traversée de l’Atlantique
+          el: Διάπλους του Ατλαντικού
+          es: Travesía del Atlántico
+          de: Atlantiküberquerung
+        detail:
+          en: Lisbon to Cancún, hitchhiking on six different boats
+          fr: De Lisbonne à Cancún, en bateau-stop sur six bateaux différents
+          el: Από τη Λισαβόνα στο Κανκούν, με ωτοστόπ σε έξι διαφορετικά σκάφη
+          es: De Lisboa a Cancún, haciendo barco-stop en seis barcos distintos
+          de: Von Lissabon nach Cancún, Hand gegen Koje auf sechs verschiedenen Booten
+        duration:
+          en: 3 months
+          fr: 3 mois
+          el: 3 μήνες
+          es: 3 meses
+          de: 3 Monate
+aside:
+  - type: list
+    title:
+      en: Qualifications
+      fr: Qualifications
+      el: Πιστοποιήσεις
+      es: Titulaciones
+      de: Qualifikationen
+    items:
+      - RYA Cruising Instructor
+      - en: Yachtmaster Ocean, commercially endorsed
+        fr: Yachtmaster Ocean, avec mention commerciale
+        el: Yachtmaster Ocean, με επαγγελματική επικύρωση
+        es: Yachtmaster Ocean, con habilitación comercial
+        de: Yachtmaster Ocean, mit gewerblicher Berechtigung
+      - en: Diesel Engine Course
+        fr: Diesel Engine Course (mécanique diesel)
+        el: Diesel Engine Course (μηχανές ντίζελ)
+        es: Diesel Engine Course (motores diésel)
+        de: Diesel Engine Course (Dieselmotoren)
+      - en: STCW 2010 Basic Safety Training
+        fr: STCW 2010, formation de base à la sécurité
+        el: STCW 2010, βασική εκπαίδευση ασφαλείας
+        es: STCW 2010, formación básica en seguridad
+        de: STCW 2010, Sicherheitsgrundausbildung
+      - en: ENG1 seafarer medical certificate
+        fr: ENG1, certificat médical de marin
+        el: ENG1, ιατρικό πιστοποιητικό ναυτικού
+        es: ENG1, certificado médico de marino
+        de: ENG1, Seediensttauglichkeitszeugnis
+      - en: VHF Short Range Certificate
+        fr: VHF Short Range Certificate (radio VHF)
+        el: VHF Short Range Certificate (ασύρματος VHF)
+        es: VHF Short Range Certificate (radio VHF)
+        de: VHF Short Range Certificate (UKW-Funk)
+      - en: Power Boat Level 2
+        fr: Power Boat Level 2 (bateau à moteur)
+        el: Power Boat Level 2 (ταχύπλοα)
+        es: Power Boat Level 2 (lancha a motor)
+        de: Power Boat Level 2 (Motorboot)
+      - en: First Aid
+        fr: Premiers secours
+        el: Πρώτες βοήθειες
+        es: Primeros auxilios
+        de: Erste Hilfe
+  - type: references
+    title:
+      en: References
+      fr: Références
+      el: Συστάσεις
+      es: Referencias
+      de: Referenzen
+    people:
+      - Nikolas Aravidis
+      - Raphaël Cavalieri
+    note:
+      en: Contact details on request.
+      fr: Coordonnées sur demande.
+      el: Στοιχεία επικοινωνίας κατόπιν αιτήματος.
+      es: Datos de contacto bajo petición.
+      de: Kontaktdaten auf Anfrage.
+wide:
+  # Each quote is copied verbatim, in the language its guest wrote it in, from the reviews
+  # published on nomade-aventure.com, globesailor.es, skippair.com, kazaden.com and on the
+  # Google Maps page of Escale Yachting, Syros (checked on 3 Dec 2026, where Google dates its
+  # reviews "a year ago", that is between December 2024 and November 2025); the other
+  # languages are translations, and the page says so. Square brackets mark an editor's change:
+  # a misspelt name or word, the subject an excerpt leaves out, or […] for words left out.
+  - type: reviews
+    title:
+      en: What crews and clients say
+      fr: Ce qu’en disent les équipiers et les clients
+      el: Τι λένε τα πληρώματα και οι πελάτες
+      es: Lo que dicen tripulantes y clientes
+      de: Was Crews und Kunden sagen
+    intro:
+      en: Reviews by the crews and clients of the Cyclades cruises he skippered in 2024 and 2025, as published on the booking sites and on Google. Each source links to its page.
+      fr: Avis des équipiers et des clients des croisières dans les Cyclades qu’il a menées comme skipper en 2024 et 2025, tels que publiés sur les sites de réservation et sur Google. Chaque source renvoie à sa page.
+      el: Κριτικές πληρωμάτων και πελατών για τις κρουαζιέρες στις Κυκλάδες που κυβέρνησε το 2024 και το 2025, όπως δημοσιεύτηκαν στους ιστότοπους κρατήσεων και στο Google. Κάθε πηγή παραπέμπει στη σελίδα της.
+      es: Opiniones de tripulantes y clientes sobre los cruceros por las Cícladas que patroneó en 2024 y 2025, tal como se publicaron en los sitios de reserva y en Google. Cada fuente enlaza con su página.
+      de: Bewertungen von Crews und Kunden der Kykladen-Törns, die er 2024 und 2025 skipperte, wie sie auf den Buchungsseiten und bei Google veröffentlicht sind. Jede Quelle verlinkt auf ihre Seite.
+    items:
+      - originalLanguage: es
+        quote:
+          es: Mención especial a nuestro skipper, [Periklis], que hizo del viaje un 10!
+          en: Special mention to our skipper, Periklis, who made the trip a 10!
+          fr: Mention spéciale à notre skipper, Periklis, qui a fait de ce voyage un 10 !
+          el: Ιδιαίτερη μνεία στον σκίπερ μας, τον Περικλή, που έκανε το ταξίδι ένα 10!
+          de: Ein besonderes Lob an unseren Skipper Periklis, der die Reise zu einer glatten 10 gemacht hat!
+        source:
+          en: Couple, May 2025, GlobeSailor, rated 5/5
+          fr: En couple, mai 2025, GlobeSailor, noté 5/5
+          el: Ζευγάρι, Μάιος 2025, GlobeSailor, βαθμολογία 5/5
+          es: En pareja, mayo de 2025, GlobeSailor, valoración 5/5
+          de: Paar, Mai 2025, GlobeSailor, bewertet mit 5/5
+        href:
+          en: https://www.globesailor.fr/croisiere-active-grece-monocoque-cp264.html?p=721
+          fr: https://www.globesailor.fr/croisiere-active-grece-monocoque-cp264.html?p=721
+          el: https://www.globesailor.fr/croisiere-active-grece-monocoque-cp264.html?p=721
+          es: https://www.globesailor.es/crucero-activo-grecia-monocasco-cp264.html?p=721
+          de: https://www.globesailor.fr/croisiere-active-grece-monocoque-cp264.html?p=721
+      - originalLanguage: fr
+        quote:
+          fr: Grâce à un tact humain rare, notre skipper était pleinement à l’écoute de nos besoins, et a su s’ajuster en toutes situations, pour ne jamais rien imposer.
+          en: Thanks to a rare human touch, our skipper was fully attentive to our needs and adapted to every situation, never imposing anything.
+          el: Χάρη σε ένα σπάνιο ανθρώπινο τακτ, ο σκίπερ μας ήταν πάντα προσεκτικός στις ανάγκες μας και προσαρμοζόταν σε κάθε κατάσταση, χωρίς να επιβάλλει ποτέ τίποτα.
+          es: Gracias a un tacto humano poco común, nuestro patrón estuvo plenamente atento a nuestras necesidades y supo adaptarse a cada situación, sin imponer nunca nada.
+          de: Mit seltenem menschlichem Feingefühl ging unser Skipper ganz auf unsere Bedürfnisse ein und passte sich jeder Situation an, ohne je etwas aufzuzwingen.
+        source:
+          en: Honeymoon couple, June 2025, Nomade Aventure
+          fr: Voyage de noces, juin 2025, Nomade Aventure
+          el: Ταξίδι του μέλιτος, Ιούνιος 2025, Nomade Aventure
+          es: Viaje de novios, junio de 2025, Nomade Aventure
+          de: Hochzeitsreise, Juni 2025, Nomade Aventure
+        href: https://www.nomade-aventure.com/avis-voyage/produit/croisiere-cyclades-grece/gre69
+      - originalLanguage: fr
+        quote:
+          fr: Nous sommes bien tombés avec Periklis, combinant ses qualités de marin avec ses qualité[s] humaines, son empathie, ses capacités d’animation.
+          en: "We were lucky to have Periklis, who combines the qualities of a sailor with human ones: empathy and a gift for bringing a group to life."
+          el: Σταθήκαμε τυχεροί με τον Περικλή, που συνδυάζει τις αρετές του ναυτικού με ανθρώπινες αρετές, ενσυναίσθηση και ικανότητα να εμψυχώνει την ομάδα.
+          es: Tuvimos suerte con Periklis, que combina sus cualidades de marino con sus cualidades humanas, su empatía y su capacidad para animar al grupo.
+          de: "Wir hatten Glück mit Periklis, der seemännisches Können mit menschlichen Qualitäten verbindet: Empathie und ein Talent, die Gruppe mitzureißen."
+        source:
+          en: Cabin cruise in the Cyclades, May 2024, Skippair, rated 5/5
+          fr: Croisière cabine dans les Cyclades, mai 2024, Skippair, noté 5/5
+          el: Κρουαζιέρα με καμπίνα στις Κυκλάδες, Μάιος 2024, Skippair, βαθμολογία 5/5
+          es: Crucero en camarote por las Cícladas, mayo de 2024, Skippair, valoración 5/5
+          de: Kojencharter in den Kykladen, Mai 2024, Skippair, bewertet mit 5/5
+        href: https://skippair.com/fr/croisiere/offres/croisiere-cabine-en-voilier-de-santorin/
+      - originalLanguage: fr
+        quote:
+          fr: "[Periklis] est très professionnel, extrêmement sympathique et s’adapte parfaitement à son équipage qu’il ne manque pas de faire progresser […]"
+          en: Periklis is very professional, extremely friendly and adapts perfectly to his crew, whom he never fails to help progress […]
+          el: Ο Περικλής είναι πολύ επαγγελματίας, εξαιρετικά συμπαθητικός και προσαρμόζεται τέλεια στο πλήρωμά του, που πάντα το βοηθά να προοδεύσει […]
+          es: Periklis es muy profesional, extremadamente simpático y se adapta perfectamente a su tripulación, a la que nunca deja de hacer progresar […]
+          de: Periklis ist sehr professionell, ausgesprochen sympathisch und stellt sich perfekt auf seine Crew ein, die er stets voranbringt […]
+        source:
+          en: Sailing week in the Small Cyclades, Google review of Escale Yachting, rated 5/5
+          fr: Semaine de voile dans les Petites Cyclades, avis Google d’Escale Yachting, noté 5/5
+          el: Εβδομάδα ιστιοπλοΐας στις Μικρές Κυκλάδες, κριτική Google για την Escale Yachting, βαθμολογία 5/5
+          es: Semana de vela por las Pequeñas Cícladas, opinión en Google de Escale Yachting, valoración 5/5
+          de: Segelwoche in den Kleinen Kykladen, Google-Bewertung von Escale Yachting, bewertet mit 5/5
+        href: https://share.google/Hj4109OfiFEKsPQCW
+      - originalLanguage: fr
+        quote:
+          fr: "[Notre skipper] était très sympathique et compétent et n’a pas hésité à rendre service (faire les courses par exemple)."
+          en: Our skipper was very friendly and competent, and never hesitated to help out (doing the shopping, for example).
+          el: Ο σκίπερ μας ήταν πολύ συμπαθητικός και ικανός και δεν δίσταζε να εξυπηρετήσει (για παράδειγμα, να κάνει τα ψώνια).
+          es: Nuestro patrón fue muy simpático y competente, y no dudó en echar una mano (hacer la compra, por ejemplo).
+          de: Unser Skipper war sehr sympathisch und kompetent und half, wo er konnte (zum Beispiel beim Einkaufen).
+        source:
+          en: Cruise in the Small Cyclades, October 2024, Kazaden
+          fr: Croisière dans les Petites Cyclades, octobre 2024, Kazaden
+          el: Κρουαζιέρα στις Μικρές Κυκλάδες, Οκτώβριος 2024, Kazaden
+          es: Crucero por las Pequeñas Cícladas, octubre de 2024, Kazaden
+          de: Törn durch die Kleinen Kykladen, Oktober 2024, Kazaden
+        href: https://www.kazaden.com/sp-voile/ac-croisiere-cabine-dans-les-cyclades-voilier-43-1264
+      - originalLanguage: fr
+        quote:
+          fr: Il faut dire qu’il a une connaissance impressionnante de l’archipel, et il pourra vous parler de la Grèce et de son histoire comme un natif.
+          en: He has an impressive knowledge of the archipelago, and can talk to you about Greece and its history like a native.
+          el: Έχει εντυπωσιακή γνώση του αρχιπελάγους και μπορεί να σας μιλήσει για την Ελλάδα και την ιστορία της σαν ντόπιος.
+          es: Tiene un conocimiento impresionante del archipiélago y puede hablarte de Grecia y de su historia como un nativo.
+          de: Er kennt den Archipel erstaunlich gut und erzählt von Griechenland und seiner Geschichte wie ein Einheimischer.
+        source:
+          en: Honeymoon couple, June 2025, Nomade Aventure
+          fr: Voyage de noces, juin 2025, Nomade Aventure
+          el: Ταξίδι του μέλιτος, Ιούνιος 2025, Nomade Aventure
+          es: Viaje de novios, junio de 2025, Nomade Aventure
+          de: Hochzeitsreise, Juni 2025, Nomade Aventure
+        href: https://www.nomade-aventure.com/avis-voyage/produit/croisiere-cyclades-grece/gre69
+      - originalLanguage: fr
+        quote:
+          fr: "Deux très belles semaines dans les Cyclades avec Periklis et Edgar comme skippers : de jolies navigations, […] nuits étoilées dans des criques sauvages. Je recommande !"
+          en: "Two lovely weeks in the Cyclades with Periklis and Edgar as skippers: beautiful sailing, […] starry nights in wild coves. I recommend it!"
+          el: "Δύο πολύ όμορφες εβδομάδες στις Κυκλάδες με σκίπερ τον Περικλή και τον Έντγκαρ: ωραίες πλεύσεις, […] έναστρες νύχτες σε άγριους όρμους. Το συστήνω!"
+          es: "Dos semanas preciosas por las Cícladas con Periklis y Edgar como patrones: navegaciones bonitas, […] noches estrelladas en calas salvajes. ¡Lo recomiendo!"
+          de: "Zwei wunderschöne Wochen in den Kykladen mit Periklis und Edgar als Skippern: schöne Törns, […] Sternennächte in wilden Buchten. Sehr zu empfehlen!"
+        source:
+          en: Two weeks in the Cyclades with two skippers, Google review of Escale Yachting, rated 5/5
+          fr: Deux semaines dans les Cyclades avec deux skippers, avis Google d’Escale Yachting, noté 5/5
+          el: Δύο εβδομάδες στις Κυκλάδες με δύο σκίπερ, κριτική Google για την Escale Yachting, βαθμολογία 5/5
+          es: Dos semanas por las Cícladas con dos patrones, opinión en Google de Escale Yachting, valoración 5/5
+          de: Zwei Wochen in den Kykladen mit zwei Skippern, Google-Bewertung von Escale Yachting, bewertet mit 5/5
+        href: https://share.google/57Y2oBSg5lfi77TQK
+      - originalLanguage: fr
+        quote:
+          fr: Il a su nous faire partager son expérience de la voile et des îles grecques avec enthousiasme et bienveillance.
+          en: He shared his experience of sailing and of the Greek islands with enthusiasm and kindness.
+          el: Μοιράστηκε μαζί μας την εμπειρία του στην ιστιοπλοΐα και στα ελληνικά νησιά με ενθουσιασμό και καλοσύνη.
+          es: Supo compartir con nosotros su experiencia de la vela y de las islas griegas con entusiasmo y amabilidad.
+          de: Er hat seine Erfahrung mit dem Segeln und den griechischen Inseln mit Begeisterung und Herzlichkeit an uns weitergegeben.
+        source:
+          en: Group cruise, July 2025, Nomade Aventure
+          fr: Croisière en groupe, juillet 2025, Nomade Aventure
+          el: Ομαδική κρουαζιέρα, Ιούλιος 2025, Nomade Aventure
+          es: Crucero en grupo, julio de 2025, Nomade Aventure
+          de: Gruppentörn, Juli 2025, Nomade Aventure
+        href: https://www.nomade-aventure.com/avis-voyage/produit/croisiere-cyclades-grece/gre69
+      - originalLanguage: en
+        quote:
+          en: Fantastic cruise, 7 days yoga and sailing. Couldn’t be better. […] very skilled skippers. Thank you Denis, Francine, Periklis and Edgar!
+          fr: Croisière fantastique, 7 jours de yoga et de voile. On ne pouvait rêver mieux. […] des skippers très compétents. Merci Denis, Francine, Periklis et Edgar !
+          el: Φανταστική κρουαζιέρα, 7 μέρες γιόγκα και ιστιοπλοΐα. Δεν θα μπορούσε να είναι καλύτερη. […] πολύ ικανοί σκίπερ. Ευχαριστούμε Ντενί, Φρανσίν, Περικλή και Έντγκαρ!
+          es: Crucero fantástico, 7 días de yoga y vela. Imposible mejorarlo. […] patrones muy competentes. ¡Gracias, Denis, Francine, Periklis y Edgar!
+          de: Fantastischer Törn, 7 Tage Yoga und Segeln. Besser hätte es nicht sein können. […] sehr kompetente Skipper. Danke, Denis, Francine, Periklis und Edgar!
+        source:
+          en: Yoga and sailing week, Google review of Escale Yachting, rated 5/5
+          fr: Semaine yoga et voile, avis Google d’Escale Yachting, noté 5/5
+          el: Εβδομάδα γιόγκα και ιστιοπλοΐας, κριτική Google για την Escale Yachting, βαθμολογία 5/5
+          es: Semana de yoga y vela, opinión en Google de Escale Yachting, valoración 5/5
+          de: Yoga- und Segelwoche, Google-Bewertung von Escale Yachting, bewertet mit 5/5
+        href: https://share.google/V8EEj6aTaePqggadi
+      - originalLanguage: fr
+        quote:
+          fr: Grâce à notre skipper, Periklis, nous avons pu profiter d’une semaine inoubliable entre une initiation à la navigation et pauses baignade magnifiques.
+          en: Thanks to our skipper, Periklis, we had an unforgettable week, between learning to sail and wonderful swimming stops.
+          el: Χάρη στον σκίπερ μας, τον Περικλή, περάσαμε μια αξέχαστη εβδομάδα, ανάμεσα σε μαθήματα ιστιοπλοΐας και υπέροχες στάσεις για μπάνιο.
+          es: Gracias a nuestro patrón, Periklis, disfrutamos de una semana inolvidable entre la iniciación a la navegación y magníficas paradas para bañarnos.
+          de: Dank unseres Skippers Periklis hatten wir eine unvergessliche Woche zwischen Segeleinführung und herrlichen Badestopps.
+        source:
+          en: Family cruise, August 2025, Nomade Aventure
+          fr: Croisière en famille, août 2025, Nomade Aventure
+          el: Οικογενειακή κρουαζιέρα, Αύγουστος 2025, Nomade Aventure
+          es: Crucero en familia, agosto de 2025, Nomade Aventure
+          de: Familientörn, August 2025, Nomade Aventure
+        href: https://www.nomade-aventure.com/avis-voyage/produit/croisiere-cyclades-grece/gre69
+  # The passages come from content/logbook.csv, and the map places them with
+  # content/logbook-places.yml. Itineraries and RYA levels stay in English, as he logged them,
+  # and the intro says so. The keys of roles, purposes, rigs and seaStates are the words the
+  # columns of logbook.csv use.
+  - type: logbook
+    title:
+      en: Logbook
+      fr: Livre de bord
+      el: Ημερολόγιο πλεύσης
+      es: Cuaderno de bitácora
+      de: Logbuch
+    intro:
+      en: "{passages} passages logged since {firstYear}: {miles} nautical miles, {days} days at sea and {nightHours} hours of night sailing. Routes appear as he logged them."
+      fr: "{passages} navigations consignées depuis {firstYear} : {miles} milles nautiques, {days} jours en mer et {nightHours} heures de navigation de nuit. Les itinéraires sont repris tels qu’il les a notés, en anglais."
+      el: "{passages} πλόες καταγεγραμμένοι από το {firstYear}: {miles} ναυτικά μίλια, {days} ημέρες στη θάλασσα και {nightHours} ώρες νυχτερινής πλεύσης. Οι διαδρομές εμφανίζονται όπως τις κατέγραψε, στα αγγλικά."
+      es: "{passages} travesías registradas desde {firstYear}: {miles} millas náuticas, {days} días en el mar y {nightHours} horas de navegación nocturna. Las rutas aparecen tal como las anotó, en inglés."
+      de: "{passages} Törns im Logbuch seit {firstYear}: {miles} Seemeilen, {days} Tage auf See und {nightHours} Stunden Nachtfahrt. Die Routen stehen so, wie er sie eingetragen hat, auf Englisch."
+    passageCount:
+      one:
+        en: "{count} passage"
+        fr: "{count} navigation"
+        el: "{count} πλους"
+        es: "{count} travesía"
+        de: "{count} Törn"
+      other:
+        en: "{count} passages"
+        fr: "{count} navigations"
+        el: "{count} πλόες"
+        es: "{count} travesías"
+        de: "{count} Törns"
+    dayCount:
+      one:
+        en: "{count} day"
+        fr: "{count} jour"
+        el: "{count} ημέρα"
+        es: "{count} día"
+        de: "{count} Tag"
+      other:
+        en: "{count} days"
+        fr: "{count} jours"
+        el: "{count} ημέρες"
+        es: "{count} días"
+        de: "{count} Tage"
+    crewCount:
+      one:
+        en: "{count} on board"
+        fr: "{count} à bord"
+        el: "{count} επιβαίνων"
+        es: "{count} a bordo"
+        de: "{count} an Bord"
+      other:
+        en: "{count} on board"
+        fr: "{count} à bord"
+        el: "{count} επιβαίνοντες"
+        es: "{count} a bordo"
+        de: "{count} an Bord"
+    yearTotal:
+      en: "{passages}, {miles} nm"
+      fr: "{passages}, {miles} milles"
+      el: "{passages}, {miles} ν.μ."
+      es: "{passages}, {miles} millas"
+      de: "{passages}, {miles} sm"
+    map:
+      label:
+        en: "Map of the logbook: {cruises} cruises as discs on their home port, {passages} passages as their route by sea. The table below lists every one."
+        fr: "Carte du livre de bord : {cruises} croisières en disques sur leur port d’attache, {passages} traversées selon leur route par mer. Le tableau en dessous les reprend toutes."
+        el: "Χάρτης του ημερολογίου: {cruises} κρουαζιέρες ως δίσκοι στο λιμάνι αφετηρίας τους, {passages} πλόες στη θαλάσσια διαδρομή τους. Ο πίνακας από κάτω τους παραθέτει όλους."
+        es: "Mapa del cuaderno: {cruises} cruceros como discos en su puerto base, {passages} travesías según su ruta por mar. La tabla de abajo las recoge todas."
+        de: "Karte des Logbuchs: {cruises} Törns als Scheiben auf ihrem Heimathafen, {passages} Überfahrten auf ihrem Seeweg. Die Tabelle darunter führt alle auf."
+      colourBy:
+        en: Colour by
+        fr: Couleur selon
+        el: Χρώμα κατά
+        es: Color según
+        de: Farbe nach
+      axes:
+        role:
+          en: Role
+          fr: Poste
+          el: Θέση
+          es: Puesto
+          de: Funktion
+        purpose:
+          en: Purpose
+          fr: Objet
+          el: Σκοπός
+          es: Motivo
+          de: Zweck
+      viewGroup:
+        en: Map view
+        fr: Vue de la carte
+        el: Προβολή χάρτη
+        es: Vista del mapa
+        de: Kartenansicht
+      views:
+        all:
+          en: All seas
+          fr: Toutes les mers
+          el: Όλες οι θάλασσες
+          es: Todos los mares
+          de: Alle Meere
+        greece:
+          en: Greece
+          fr: Grèce
+          el: Ελλάδα
+          es: Grecia
+          de: Griechenland
+      cruise:
+        en: "Cruise out of a home port and back: the area of the disc follows the miles"
+        fr: "Croisière au départ d’un port et retour : la surface du disque suit les milles"
+        el: "Κρουαζιέρα με αφετηρία και επιστροφή σε λιμάνι: το εμβαδόν του δίσκου ακολουθεί τα μίλια"
+        es: "Crucero con salida y regreso a un puerto: el área del disco sigue las millas"
+        de: "Törn ab einem Hafen und zurück: die Fläche der Scheibe folgt den Meilen"
+      discMiles:
+        en: "{miles} nm"
+        fr: "{miles} milles"
+        el: "{miles} ν.μ."
+        es: "{miles} millas"
+        de: "{miles} sm"
+      passage:
+        en: Passage from port to port
+        fr: Traversée d’un port à un autre
+        el: Πλους από λιμάνι σε λιμάνι
+        es: Travesía de un puerto a otro
+        de: Überfahrt von Hafen zu Hafen
+      departure:
+        en: departure
+        fr: départ
+        el: αναχώρηση
+        es: salida
+        de: Abfahrt
+      arrival:
+        en: arrival
+        fr: arrivée
+        el: άφιξη
+        es: llegada
+        de: Ankunft
+      routes:
+        en: Passages follow the shortest way by sea between the logged ports, and the Atlantic crossing the trade wind route.
+        fr: Les traversées suivent le plus court chemin par mer entre les ports notés, et la transatlantique la route des alizés.
+        el: Οι πλόες ακολουθούν τη συντομότερη θαλάσσια διαδρομή ανάμεσα στα καταγεγραμμένα λιμάνια, και ο διάπλους του Ατλαντικού τη διαδρομή των αληγών ανέμων.
+        es: Las travesías siguen el camino más corto por mar entre los puertos anotados, y la del Atlántico la ruta de los alisios.
+        de: Die Überfahrten folgen dem kürzesten Seeweg zwischen den eingetragenen Häfen, die Atlantiküberquerung der Passatroute.
+      failed:
+        en: The map could not load. The table below lists every passage.
+        fr: La carte n’a pas pu se charger. Le tableau en dessous reprend toutes les navigations.
+        el: Ο χάρτης δεν φορτώθηκε. Ο πίνακας από κάτω παραθέτει όλους τους πλόες.
+        es: El mapa no se ha podido cargar. La tabla de abajo recoge todas las travesías.
+        de: Die Karte konnte nicht geladen werden. Die Tabelle darunter führt alle Törns auf.
+    table:
+      en: "Every passage, as a table: {passages}"
+      fr: "Toutes les navigations, en tableau : {passages}"
+      el: "Όλοι οι πλόες, σε πίνακα: {passages}"
+      es: "Todas las travesías, en tabla: {passages}"
+      de: "Alle Törns als Tabelle: {passages}"
+    columns:
+      when:
+        en: Date
+        fr: Date
+        el: Ημερομηνία
+        es: Fecha
+        de: Datum
+      boat:
+        en: Boat
+        fr: Bateau
+        el: Σκάφος
+        es: Barco
+        de: Boot
+      role:
+        en: Role
+        fr: Poste
+        el: Θέση
+        es: Puesto
+        de: Funktion
+      route:
+        en: Route
+        fr: Itinéraire
+        el: Διαδρομή
+        es: Ruta
+        de: Route
+      miles:
+        en: Miles
+        fr: Milles
+        el: Μίλια
+        es: Millas
+        de: Meilen
+      nightHours:
+        en: Night hours
+        fr: Heures de nuit
+        el: Ώρες νύχτας
+        es: Horas nocturnas
+        de: Nachtstunden
+      maxGust:
+        en: Max gust (kn)
+        fr: Rafale max (nd)
+        el: Μέγ. ριπή (κόμβοι)
+        es: Racha máx. (nudos)
+        de: Max. Böe (kn)
+      seaState:
+        en: Sea state
+        fr: État de la mer
+        el: Κατάσταση θάλασσας
+        es: Estado del mar
+        de: Seegang
+    roles:
+      skipper:
+        en: Skipper
+        fr: Skipper
+        el: Σκίπερ
+        es: Patrón
+        de: Skipper
+      firstMate:
+        en: First mate
+        fr: Second
+        el: Ύπαρχος
+        es: Primer oficial
+        de: Erster Maat
+      crew:
+        en: Crew
+        fr: Équipier
+        el: Μέλος πληρώματος
+        es: Tripulante
+        de: Crewmitglied
+    purposes:
+      charter:
+        en: Charter
+        fr: Location avec skipper
+        el: Ναύλωση
+        es: Chárter
+        de: Charter
+      circusTour:
+        en: Circus tour
+        fr: Tournée de cirque
+        el: Περιοδεία τσίρκου
+        es: Gira de circo
+        de: Zirkustournee
+      delivery:
+        en: Delivery
+        fr: Convoyage
+        el: Μεταφορά σκάφους
+        es: Traslado
+        de: Überführung
+      flotilla:
+        en: Flotilla
+        fr: Flottille
+        el: Φλοτίλα
+        es: Flotilla
+        de: Flottille
+      bandTour:
+        en: Jazz band tour
+        fr: Tournée d’un groupe de jazz
+        el: Περιοδεία τζαζ μπάντας
+        es: Gira de una banda de jazz
+        de: Tournee einer Jazzband
+      learning:
+        en: Learning to sail
+        fr: Apprentissage de la voile
+        el: Εκμάθηση ιστιοπλοΐας
+        es: Aprendizaje de la vela
+        de: Segeln lernen
+      regatta:
+        en: Regatta
+        fr: Régate
+        el: Ρεγκάτα
+        es: Regata
+        de: Regatta
+      teaching:
+        en: Teaching sailing
+        fr: Enseignement de la voile
+        el: Διδασκαλία ιστιοπλοΐας
+        es: Enseñanza de la vela
+        de: Segelunterricht
+      travelling:
+        en: Travelling
+        fr: Voyage
+        el: Ταξίδι
+        es: Viaje
+        de: Reise
+    # The map colours a passage by one of three groups of purposes.
+    purposeGroups:
+      guests:
+        label:
+          en: Charters and tours
+          fr: Charters et tournées
+          el: Ναυλώσεις και περιοδείες
+          es: Chárteres y giras
+          de: Charter und Tourneen
+        purposes:
+          - charter
+          - flotilla
+          - circusTour
+          - bandTour
+      passages:
+        label:
+          en: Deliveries and voyages
+          fr: Convoyages et voyages
+          el: Μεταφορές σκαφών και ταξίδια
+          es: Traslados y viajes
+          de: Überführungen und Reisen
+        purposes:
+          - delivery
+          - travelling
+      training:
+        label:
+          en: Training and racing
+          fr: Formation et régates
+          el: Εκπαίδευση και αγώνες
+          es: Formación y regatas
+          de: Ausbildung und Regatten
+        purposes:
+          - learning
+          - teaching
+          - regatta
+    rigs:
+      sloop:
+        en: sloop
+        fr: sloop
+        el: σλουπ
+        es: balandro
+        de: Slup
+      ketch:
+        en: ketch
+        fr: ketch
+        el: κετς
+        es: queche
+        de: Ketsch
+      catamaran:
+        en: catamaran
+        fr: catamaran
+        el: καταμαράν
+        es: catamarán
+        de: Katamaran
+    # Douglas sea scale.
+    seaStates:
+      calm:
+        en: Calm
+        fr: Calme
+        el: Ήρεμη
+        es: Calma
+        de: Ruhig
+      smooth:
+        en: Smooth
+        fr: Belle
+        el: Ήπια
+        es: Marejadilla
+        de: Schwach bewegt
+      slight:
+        en: Slight
+        fr: Peu agitée
+        el: Ελαφρώς κυματώδης
+        es: Marejada
+        de: Leicht bewegt
+      moderate:
+        en: Moderate
+        fr: Agitée
+        el: Κυματώδης
+        es: Fuerte marejada
+        de: Mäßig bewegt
+      rough:
+        en: Rough
+        fr: Forte
+        el: Τρικυμιώδης
+        es: Gruesa
+        de: Grob
+      very rough:
+        en: Very rough
+        fr: Très forte
+        el: Πολύ τρικυμιώδης
+        es: Muy gruesa
+        de: Sehr grob
+      high:
+        en: High
+        fr: Grosse
+        el: Θυελλώδης
+        es: Arbolada
+        de: Hoch

@@ -1,0 +1,252 @@
+# What every profile shares: the languages of the site, the words of its interface, and who
+# Periklis is. Each profile has a file of its own next to this one, named after it under `profiles`,
+# in the order of the tabs. README.md describes every field.
+
+# A text in the five languages is written
+#   title:
+#     en: Skipper
+#     fr: Skipper
+#     el: Σκίπερ
+#     es: Patrón
+#     de: Skipper
+# and a text that reads the same in every language (a name, a date, a link) is written once:
+#   org: Seafarer
+
+# What search engines show under the page's name, in English.
+description: "Periklis DAZY: multilingual skipper, RYA Cruising Instructor and Yachtmaster Ocean. Also a brass musician and composer, and an engineer from École Centrale de Lyon."
+# The profiles, in the order of their tabs: each one is the file content/<name>.yml.
+profiles:
+  - sailing
+  - music
+  - engineering
+languages:
+  - code: en
+    label: EN
+    name: English
+    flag: gb
+  - code: fr
+    label: FR
+    name: Français
+    flag: fr
+  - code: el
+    label: ΕΛ
+    name: Ελληνικά
+    flag: gr
+  - code: es
+    label: ES
+    name: Español
+    flag: es
+  - code: de
+    label: DE
+    name: Deutsch
+    flag: de
+person:
+  name: Periklis DAZY
+  tagline:
+    en: Skipper by trade, musician at heart, engineer by training.
+    fr: Skipper de métier, musicien de cœur, ingénieur de formation.
+    el: Σκίπερ στο επάγγελμα, μουσικός στην ψυχή, μηχανικός στις σπουδές.
+    es: Patrón de profesión, músico de corazón, ingeniero de formación.
+    de: Skipper von Beruf, Musiker aus Leidenschaft, Ingenieur von Haus aus.
+  contact:
+    email: periklisdazy@gmail.com
+    # International format, with no-break spaces so the number never wraps.
+    phone: +33 6 58 86 29 32
+    location:
+      en: France
+      fr: France
+      el: Γαλλία
+      es: Francia
+      de: Frankreich
+  languages:
+    - level:
+        en: Native
+        fr: Langues maternelles
+        el: Μητρικές
+        es: Lenguas maternas
+        de: Muttersprachen
+      names:
+        en: French, Greek
+        fr: français, grec
+        el: γαλλικά, ελληνικά
+        es: francés, griego
+        de: Französisch, Griechisch
+    - level:
+        en: Fluent
+        fr: Courant
+        el: Άριστα
+        es: Fluido
+        de: Fließend
+      names:
+        en: English, Spanish
+        fr: anglais, espagnol
+        el: αγγλικά, ισπανικά
+        es: inglés, español
+        de: Englisch, Spanisch
+    - level:
+        en: Intermediate
+        fr: Intermédiaire
+        el: Καλά
+        es: Intermedio
+        de: Gute Kenntnisse
+      names:
+        en: German
+        fr: allemand
+        el: γερμανικά
+        es: alemán
+        de: Deutsch
+  # Shown under the tagline, since it holds for every profile.
+  approach:
+    title:
+      en: How I work
+      fr: Ma façon de travailler
+      el: Πώς δουλεύω
+      es: Cómo trabajo
+      de: Wie ich arbeite
+    text:
+      en: strong interpersonal skills, problem solving, quick learning and adapting, customer oriented.
+      fr: excellent relationnel, résolution de problèmes, apprentissage et adaptation rapides, sens du client.
+      el: ισχυρές διαπροσωπικές δεξιότητες, επίλυση προβλημάτων, γρήγορη μάθηση και προσαρμογή, προσανατολισμός στον πελάτη.
+      es: grandes dotes de relación, resolución de problemas, aprendizaje y adaptación rápidos, orientación al cliente.
+      de: ausgeprägte soziale Kompetenz, Problemlösung, schnelles Lernen und Anpassen, Kundenorientierung.
+  # Shown in a band at the foot of every profile.
+  offWatch:
+    title:
+      en: Off watch
+      fr: Hors quart
+      el: Εκτός βάρδιας
+      es: Fuera de guardia
+      de: Freiwache
+    text:
+      en: Running, playing music, swimming, travelling, trekking, the great outdoors, cooking.
+      fr: Course à pied, musique, natation, voyages, randonnée, grand air, cuisine.
+      el: Τρέξιμο, μουσική, κολύμπι, ταξίδια, πεζοπορία, φύση, μαγειρική.
+      es: Correr, música, natación, viajes, senderismo, naturaleza, cocina.
+      de: Laufen, Musizieren, Schwimmen, Reisen, Trekking, Natur, Kochen.
+    links:
+      - label:
+          en: 10 km road race in 42′40″
+          fr: 10 km sur route en 42′40″
+          el: 10 χλμ. δρόμου σε 42′40″
+          es: 10 km en ruta en 42′40″
+          de: 10 km Straßenlauf in 42:40
+        detail:
+          en: French Athletics Federation results
+          fr: Résultats, Fédération française d’athlétisme
+          el: Αποτελέσματα, Γαλλική Ομοσπονδία Στίβου
+          es: Resultados, Federación Francesa de Atletismo
+          de: Ergebnisse, Französischer Leichtathletikverband
+        href: https://www.athle.fr/athletes/1511999/resultats
+# The words of the interface.
+ui:
+  languageGroup:
+    en: Language
+    fr: Langue
+    el: Γλώσσα
+    es: Idioma
+    de: Sprache
+  profilesNav:
+    en: Profiles
+    fr: Profils
+    el: Προφίλ
+    es: Perfiles
+    de: Profile
+  saveAsPdf:
+    en: Save as PDF
+    fr: Enregistrer en PDF
+    el: Αποθήκευση PDF
+    es: Guardar en PDF
+    de: Als PDF speichern
+  saveAsPdfShort: PDF
+  saveAsPdfHint:
+    en: "Opens the print dialog: choose Save as PDF"
+    fr: "Ouvre la fenêtre d’impression : choisir Enregistrer au format PDF"
+    el: "Ανοίγει το παράθυρο εκτύπωσης: επιλέξτε Αποθήκευση ως PDF"
+    es: "Abre el cuadro de impresión: elige Guardar como PDF"
+    de: "Öffnet den Druckdialog: „Als PDF speichern“ wählen"
+  email:
+    en: Email
+    fr: E-mail
+    el: Email
+    es: Correo
+    de: E-Mail
+  phone:
+    en: Phone
+    fr: Téléphone
+    el: Τηλέφωνο
+    es: Teléfono
+    de: Telefon
+  location:
+    en: Based in
+    fr: Basé en
+    el: Έδρα
+    es: Ubicación
+    de: Standort
+  languages:
+    en: Languages
+    fr: Langues
+    el: Γλώσσες
+    es: Idiomas
+    de: Sprachen
+  notProvided:
+    en: Not provided yet
+    fr: Pas encore renseigné
+    el: Δεν έχει συμπληρωθεί
+    es: Aún sin indicar
+    de: Noch nicht angegeben
+  lookingFor:
+    en: Looking for
+    fr: Recherche
+    el: Αναζητώ
+    es: Busco
+    de: Suche
+  colon:
+    en: ": "
+    fr: " : "
+    el: ": "
+    es: ": "
+    de: ": "
+  translatedFrom:
+    en: translated from {language}
+    fr: traduit {language}
+    el: μετάφραση από {language}
+    es: traducido {language}
+    de: aus dem {language} übersetzt
+  # The language a quote was written in, worded to fit the translatedFrom sentence.
+  sourceLanguages:
+    en:
+      en: English
+      fr: de l’anglais
+      el: τα αγγλικά
+      es: del inglés
+      de: Englischen
+    fr:
+      en: French
+      fr: du français
+      el: τα γαλλικά
+      es: del francés
+      de: Französischen
+    es:
+      en: Spanish
+      fr: de l’espagnol
+      el: τα ισπανικά
+      es: del español
+      de: Spanischen
+  hoistLabel:
+    en: "{word} in International Code of Signals flags"
+    fr: "{word} en pavillons du Code international des signaux"
+    el: "{word} με σημαίες του Διεθνούς Κώδικα Σημάτων"
+    es: "{word} en banderas del Código Internacional de Señales"
+    de: "{word} in Flaggen des Internationalen Signalbuchs"
+  detailsLabel:
+    en: "{profile}: more details"
+    fr: "{profile} : détails"
+    el: "{profile}: λεπτομέρειες"
+    es: "{profile}: más detalles"
+    de: "{profile}: weitere Details"
+  documentTitle:
+    en: "{name} – {profile} CV"
+    fr: "{name} – CV {profile}"
+    el: "{name} – Βιογραφικό, {profile}"
+    es: "{name} – CV {profile}"
+    de: "{name} – Lebenslauf {profile}"

@@ -1,0 +1,522 @@
+# The Music tab. README.md describes every block and field.
+
+label:
+  en: Music
+  fr: Musique
+  el: Μουσική
+  es: Música
+  de: Musik
+signal:
+  en: MUSIC
+  fr: MUSIQUE
+  el: MUSIC
+  es: MUSICA
+  de: MUSIK
+headline:
+  en: Brass musician, composer, circus artist
+  fr: Musicien cuivres, compositeur, artiste de cirque
+  el: Μουσικός χάλκινων πνευστών, συνθέτης, καλλιτέχνης τσίρκου
+  es: Músico de metales, compositor, artista de circo
+  de: Blechbläser, Komponist, Zirkusartist
+standfirst:
+  en: "Writing and playing music for unique and original live performances: circus, cabaret, street bands, festivals and studio sessions."
+  fr: "Écrire et jouer de la musique pour des spectacles vivants uniques et originaux : cirque, cabaret, musique de rue, festivals et studio."
+  el: "Γράφει και παίζει μουσική για μοναδικές και πρωτότυπες ζωντανές παραστάσεις: τσίρκο, καμπαρέ, μπάντες δρόμου, φεστιβάλ και στούντιο."
+  es: "Escribe y toca música para espectáculos en directo únicos y originales: circo, cabaret, bandas callejeras, festivales y estudio."
+  de: "Schreibt und spielt Musik für einzigartige, originelle Live-Auftritte: Zirkus, Kabarett, Straßenmusik, Festivals und Studio."
+figures:
+  - value: 20+
+    label:
+      en: years playing brass, self-taught
+      fr: ans de cuivres, en autodidacte
+      el: χρόνια στα χάλκινα, αυτοδίδακτος
+      es: años tocando metales, autodidacta
+      de: Jahre an Blechblasinstrumenten, autodidaktisch
+  - value: "3"
+    label:
+      en: "brass instruments: trumpet, trombone and sousaphone"
+      fr: "cuivres : trompette, trombone et soubassophone"
+      el: "χάλκινα πνευστά: τρομπέτα, τρομπόνι και σουζάφωνο"
+      es: "instrumentos de metal: trompeta, trombón y sousáfono"
+      de: "Blechblasinstrumente: Trompete, Posaune und Sousaphon"
+  - value: "2"
+    label:
+      en: one-hour show scores composed
+      fr: musiques de spectacle d’une heure composées
+      el: μουσικές ωριαίων παραστάσεων
+      es: partituras de espectáculos de una hora
+      de: einstündige Showmusiken komponiert
+  - value: "5"
+    label:
+      en: studio recordings
+      fr: enregistrements en studio
+      el: ηχογραφήσεις στο στούντιο
+      es: grabaciones de estudio
+      de: Studioaufnahmen
+main:
+  - type: log
+    placeOnOwnLine: true
+    title:
+      en: On stage
+      fr: Sur scène
+      el: Στη σκηνή
+      es: En escena
+      de: Auf der Bühne
+    rows:
+      - when: "2025"
+        title:
+          en: Carnival street bands (blocos)
+          fr: Fanfares de rue du carnaval (blocos)
+          el: Μπάντες δρόμου του καρναβαλιού (blocos)
+          es: Comparsas callejeras del carnaval (blocos)
+          de: Straßenbands im Karneval (Blocos)
+        org: Boitatá, Céu na Terra, Bigode de Leoncio
+        place:
+          en: Rio de Janeiro, Brazil
+          fr: Rio de Janeiro, Brésil
+          el: Ρίο ντε Τζανέιρο, Βραζιλία
+          es: Río de Janeiro, Brasil
+          de: Rio de Janeiro, Brasilien
+        duration:
+          en: 1 month
+          fr: 1 mois
+          el: 1 μήνας
+          es: 1 mes
+          de: 1 Monat
+      - when: 2022–2023
+        title:
+          en: Summer tour
+          fr: Tournée d’été
+          el: Καλοκαιρινή περιοδεία
+          es: Gira de verano
+          de: Sommertournee
+        org: Kokowumba and Friends
+        detail:
+          en: Congolese rumba, Greece
+          fr: Rumba congolaise, Grèce
+          el: Κονγκολέζικη ρούμπα, Ελλάδα
+          es: Rumba congoleña, Grecia
+          de: Kongolesische Rumba, Griechenland
+        duration:
+          en: 2 weeks
+          fr: 2 semaines
+          el: 2 εβδομάδες
+          es: 2 semanas
+          de: 2 Wochen
+      - when: "2020"
+        title:
+          en: Mardi Gras parades
+          fr: Parades du Mardi gras
+          el: Παρελάσεις του Mardi Gras
+          es: Desfiles del Mardi Gras
+          de: Mardi-Gras-Paraden
+        place:
+          en: New Orleans, USA
+          fr: La Nouvelle-Orléans, États-Unis
+          el: Νέα Ορλεάνη, ΗΠΑ
+          es: Nueva Orleans, EE. UU.
+          de: New Orleans, USA
+        duration:
+          en: 1 month
+          fr: 1 mois
+          el: 1 μήνας
+          es: 1 mes
+          de: 1 Monat
+      - when: "2019"
+        title:
+          en: Postmodern close-harmony swing
+          fr: Swing postmoderne en close harmony
+          el: Μεταμοντέρνο swing με close harmony
+          es: Swing posmoderno de close harmony
+          de: Postmoderner Close-Harmony-Swing
+        org: Queen Cake
+        place:
+          en: France
+          fr: France
+          el: Γαλλία
+          es: Francia
+          de: Frankreich
+        duration:
+          en: 1 month
+          fr: 1 mois
+          el: 1 μήνας
+          es: 1 mes
+          de: 1 Monat
+      - when: "2017"
+        title:
+          en: Soundpainting with Za!
+          fr: Soundpainting avec Za!
+          el: Soundpainting με τους Za!
+          es: Soundpainting con Za!
+          de: Soundpainting mit Za!
+        org: Verão Azul Festival
+        place:
+          en: Lagos, Portugal
+          fr: Lagos, Portugal
+          el: Λάγος, Πορτογαλία
+          es: Lagos, Portugal
+          de: Lagos, Portugal
+        duration:
+          en: 7 days
+          fr: 7 jours
+          el: 7 ημέρες
+          es: 7 días
+          de: 7 Tage
+  - type: log
+    placeOnOwnLine: true
+    title:
+      en: On the road and at sea
+      fr: Sur la route et en mer
+      el: Στον δρόμο και στη θάλασσα
+      es: En la carretera y en el mar
+      de: Unterwegs und auf See
+    rows:
+      - when: 2020–2023
+        title:
+          en: Skipper and band leader
+          fr: Skipper et chef d’orchestre
+          el: Σκίπερ και αρχηγός μπάντας
+          es: Patrón y líder de la banda
+          de: Skipper und Bandleader
+        org: Seaclown Sailing Circus
+        href: https://seaclowncircus.wordpress.com/
+        detail:
+          en: Cabaret show travelling on sailing boats
+          fr: Spectacle de cabaret itinérant à bord de voiliers
+          el: Παράσταση καμπαρέ που ταξιδεύει με ιστιοφόρα
+          es: Espectáculo de cabaret itinerante a bordo de veleros
+          de: Kabarettshow, unterwegs auf Segelbooten
+        duration:
+          en: 3-month tours
+          fr: tournées de 3 mois
+          el: περιοδείες 3 μηνών
+          es: giras de 3 meses
+          de: 3-Monats-Touren
+      - when: 2019, 2021, 2022
+        title:
+          en: Musician and acrobat
+          fr: Musicien et acrobate
+          el: Μουσικός και ακροβάτης
+          es: Músico y acróbata
+          de: Musiker und Akrobat
+        org: Circus I Love You
+        href:
+          en: https://circusiloveyou.com/en/
+          fr: https://circusiloveyou.com/fr/
+          el: https://circusiloveyou.com/en/
+          es: https://circusiloveyou.com/en/
+          de: https://circusiloveyou.com/en/
+        detail:
+          en: Contemporary circus without animals, touring Europe
+          fr: Cirque contemporain sans animaux, en tournée en Europe
+          el: Σύγχρονο τσίρκο χωρίς ζώα, σε περιοδεία στην Ευρώπη
+          es: Circo contemporáneo sin animales, de gira por Europa
+          de: Zeitgenössischer Zirkus ohne Tiere, auf Tournee durch Europa
+        duration:
+          en: 5-month tours
+          fr: tournées de 5 mois
+          el: περιοδείες 5 μηνών
+          es: giras de 5 meses
+          de: 5-Monats-Touren
+      - when: "2021"
+        title:
+          en: Touring by bicycle with a forró street band
+          fr: Tournée à vélo avec un groupe de forró de rue
+          el: Περιοδεία με ποδήλατο με μια μπάντα δρόμου forró
+          es: Gira en bicicleta con una banda callejera de forró
+          de: Fahrradtournee mit einer Forró-Straßenband
+        org: RandoVeloForro
+        href: https://www.instagram.com/madame.forro/reel/Cj31PWqI4LV/
+        place:
+          en: France
+          fr: France
+          el: Γαλλία
+          es: Francia
+          de: Frankreich
+        duration:
+          en: 1 month
+          fr: 1 mois
+          el: 1 μήνας
+          es: 1 mes
+          de: 1 Monat
+      - when: "2018"
+        title:
+          en: Hot jazz on the high seas
+          fr: Du hot jazz en haute mer
+          el: Hot jazz στην ανοιχτή θάλασσα
+          es: Hot jazz en alta mar
+          de: Hot Jazz auf hoher See
+        org: Honky Tonk
+        href: https://honkytonksail.com/
+        detail:
+          en: Sailing from Ireland to France
+          fr: En naviguant de l’Irlande à la France
+          el: Πλέοντας από την Ιρλανδία στη Γαλλία
+          es: Navegando de Irlanda a Francia
+          de: Auf dem Segeltörn von Irland nach Frankreich
+        duration:
+          en: 3 weeks
+          fr: 3 semaines
+          el: 3 εβδομάδες
+          es: 3 semanas
+          de: 3 Wochen
+  - type: log
+    placeOnOwnLine: true
+    title:
+      en: Composer
+      fr: Compositeur
+      el: Συνθέτης
+      es: Compositor
+      de: Komponist
+    rows:
+      - when: "2022"
+        title:
+          en: One-hour score for “I Love You Two”
+          fr: Musique d’une heure pour « I Love You Two »
+          el: Μουσική μίας ώρας για το «I Love You Two»
+          es: Partitura de una hora para «I Love You Two»
+          de: Einstündige Musik für „I Love You Two“
+        org: Circus I Love You
+        href:
+          en: https://circusiloveyou.com/en/
+          fr: https://circusiloveyou.com/fr/
+          el: https://circusiloveyou.com/en/
+          es: https://circusiloveyou.com/en/
+          de: https://circusiloveyou.com/en/
+        detail:
+          en: Composed, arranged, taught and performed, for a six-piece combo
+          fr: Composée, arrangée, transmise et jouée, pour un combo de six musiciens
+          el: Σύνθεση, ενορχήστρωση, διδασκαλία και ερμηνεία, για εξαμελές σχήμα
+          es: Compuesta, arreglada, enseñada e interpretada, para un combo de seis músicos
+          de: Komponiert, arrangiert, einstudiert und gespielt, für ein Sextett
+      - when: "2021"
+        title:
+          en: One-hour score for “Jump Cut”
+          fr: Musique d’une heure pour « Jump Cut »
+          el: Μουσική μίας ώρας για το «Jump Cut»
+          es: Partitura de una hora para «Jump Cut»
+          de: Einstündige Musik für „Jump Cut“
+        org: Double Take Cinematic Circus
+        href: https://fr.doubletakecinematiccircus.com/jumpcut
+        detail:
+          en: Composed, arranged and recorded; original music credited with Vizi
+          fr: Composée, arrangée et enregistrée ; musique originale cosignée avec Vizi
+          el: Σύνθεση, ενορχήστρωση και ηχογράφηση· πρωτότυπη μουσική, συνυπογραφή με Vizi
+          es: Compuesta, arreglada y grabada; música original firmada junto a Vizi
+          de: Komponiert, arrangiert und aufgenommen; Originalmusik gemeinsam mit Vizi
+  - type: log
+    placeOnOwnLine: true
+    title:
+      en: In the studio
+      fr: En studio
+      el: Στο στούντιο
+      es: En el estudio
+      de: Im Studio
+    rows:
+      - when: "2022"
+        title:
+          en: “Tango Ekoki” album
+          fr: Album « Tango Ekoki »
+          el: Άλμπουμ «Tango Ekoki»
+          es: Álbum «Tango Ekoki»
+          de: Album „Tango Ekoki“
+        org: Kokowumba and Friends
+        place:
+          en: Athens, Greece
+          fr: Athènes, Grèce
+          el: Αθήνα, Ελλάδα
+          es: Atenas, Grecia
+          de: Athen, Griechenland
+        detail:
+          en: Congolese rumba. Trumpets and trombones transcribed by ear, arranged and recorded
+          fr: Rumba congolaise. Trompettes et trombones relevés à l’oreille, arrangés et enregistrés
+          el: "Κονγκολέζικη ρούμπα. Τρομπέτες και τρομπόνια: μεταγραφή με το αυτί, ενορχήστρωση και ηχογράφηση"
+          es: Rumba congoleña. Trompetas y trombones transcritos de oído, arreglados y grabados
+          de: Kongolesische Rumba. Trompeten und Posaunen nach Gehör transkribiert, arrangiert und aufgenommen
+      - when: "2020"
+        title:
+          en: “Maghreb Construction” album
+          fr: Album « Maghreb Construction »
+          el: Άλμπουμ «Maghreb Construction»
+          es: Álbum «Maghreb Construction»
+          de: Album „Maghreb Construction“
+        org: Baklawa Music
+        place:
+          en: Marseille, France
+          fr: Marseille, France
+          el: Μασσαλία, Γαλλία
+          es: Marsella, Francia
+          de: Marseille, Frankreich
+        detail:
+          en: Trumpets and trombones composed, arranged and recorded
+          fr: Trompettes et trombones composés, arrangés et enregistrés
+          el: "Τρομπέτες και τρομπόνια: σύνθεση, ενορχήστρωση και ηχογράφηση"
+          es: Trompetas y trombones compuestos, arreglados y grabados
+          de: Trompeten und Posaunen komponiert, arrangiert und aufgenommen
+      - when: "2017"
+        title:
+          en: “Sur l’oreille” album
+          fr: Album « Sur l’oreille »
+          el: Άλμπουμ «Sur l’oreille»
+          es: Álbum «Sur l’oreille»
+          de: Album „Sur l’oreille“
+        org: Trankilesha
+        place:
+          en: Paris, France
+          fr: Paris, France
+          el: Παρίσι, Γαλλία
+          es: París, Francia
+          de: Paris, Frankreich
+        detail:
+          en: Ska jazz. Trumpets and trombones composed, arranged and recorded
+          fr: Ska jazz. Trompettes et trombones composés, arrangés et enregistrés
+          el: "Σκα τζαζ. Τρομπέτες και τρομπόνια: σύνθεση, ενορχήστρωση και ηχογράφηση"
+          es: Ska jazz. Trompetas y trombones compuestos, arreglados y grabados
+          de: Ska-Jazz. Trompeten und Posaunen komponiert, arrangiert und aufgenommen
+      - when: "2016"
+        title:
+          en: Trumpet recordings
+          fr: Enregistrements de trompettes
+          el: Ηχογραφήσεις τρομπέτας
+          es: Grabaciones de trompeta
+          de: Trompetenaufnahmen
+        org: Red Rooms Records
+        place:
+          en: Rabat, Morocco
+          fr: Rabat, Maroc
+          el: Ραμπάτ, Μαρόκο
+          es: Rabat, Marruecos
+          de: Rabat, Marokko
+        detail:
+          en: Trumpets composed, arranged and recorded
+          fr: Trompettes composées, arrangées et enregistrées
+          el: "Τρομπέτες: σύνθεση, ενορχήστρωση και ηχογράφηση"
+          es: Trompetas compuestas, arregladas y grabadas
+          de: Trompeten komponiert, arrangiert und aufgenommen
+      - when: "2009"
+        title:
+          en: “Le zgen au vent” album
+          fr: Album « Le zgen au vent »
+          el: Άλμπουμ «Le zgen au vent»
+          es: Álbum «Le zgen au vent»
+          de: Album „Le zgen au vent“
+        org: Trankilesha
+        place:
+          en: Paris, France
+          fr: Paris, France
+          el: Παρίσι, Γαλλία
+          es: París, Francia
+          de: Paris, Frankreich
+        detail:
+          en: Ska jazz. Trumpets composed, arranged and recorded
+          fr: Ska jazz. Trompettes composées, arrangées et enregistrées
+          el: "Σκα τζαζ. Τρομπέτες: σύνθεση, ενορχήστρωση και ηχογράφηση"
+          es: Ska jazz. Trompetas compuestas, arregladas y grabadas
+          de: Ska-Jazz. Trompeten komponiert, arrangiert und aufgenommen
+aside:
+  - type: list
+    title:
+      en: Instruments
+      fr: Instruments
+      el: Όργανα
+      es: Instrumentos
+      de: Instrumente
+    items:
+      - en: Trumpet
+        fr: Trompette
+        el: Τρομπέτα
+        es: Trompeta
+        de: Trompete
+      - en: Trombone
+        fr: Trombone
+        el: Τρομπόνι
+        es: Trombón
+        de: Posaune
+      - en: Sousaphone
+        fr: Soubassophone
+        el: Σουζάφωνο
+        es: Sousáfono
+        de: Sousaphon
+  - type: list
+    title:
+      en: Training
+      fr: Formation
+      el: Μουσική εκπαίδευση
+      es: Formación
+      de: Ausbildung
+    items:
+      - en: Forró masterclass with Kiko Horta, Durval Pereira, Carol Panesi, Aquiles Moraes, Laura Laguber and Guto Wirtti, Rio de Janeiro, 2025 (2 weeks)
+        fr: Masterclass de forró avec Kiko Horta, Durval Pereira, Carol Panesi, Aquiles Moraes, Laura Laguber et Guto Wirtti, Rio de Janeiro, 2025 (2 semaines)
+        el: Masterclass forró με τους Kiko Horta, Durval Pereira, Carol Panesi, Aquiles Moraes, Laura Laguber και Guto Wirtti, Ρίο ντε Τζανέιρο, 2025 (2 εβδομάδες)
+        es: Clase magistral de forró con Kiko Horta, Durval Pereira, Carol Panesi, Aquiles Moraes, Laura Laguber y Guto Wirtti, Río de Janeiro, 2025 (2 semanas)
+        de: Forró-Meisterkurs bei Kiko Horta, Durval Pereira, Carol Panesi, Aquiles Moraes, Laura Laguber und Guto Wirtti, Rio de Janeiro, 2025 (2 Wochen)
+      - en: Georgian polyphonic singing with Frank Kane, Montpellier, 2024 (1 week)
+        fr: Polyphonies géorgiennes avec Frank Kane, Montpellier, 2024 (1 semaine)
+        el: Γεωργιανή πολυφωνία με τον Frank Kane, Μονπελιέ, 2024 (1 εβδομάδα)
+        es: Polifonía georgiana con Frank Kane, Montpellier, 2024 (1 semana)
+        de: Georgische Polyphonie bei Frank Kane, Montpellier, 2024 (1 Woche)
+      - en: Brass, self-taught, since 2003
+        fr: Cuivres en autodidacte, depuis 2003
+        el: Χάλκινα πνευστά, αυτοδίδακτος, από το 2003
+        es: Metales, autodidacta, desde 2003
+        de: Blechblasinstrumente, autodidaktisch, seit 2003
+      - en: Classical violin and solfège, Conservatoire du centre de Paris, 1990–1998
+        fr: Violon classique et solfège, Conservatoire du centre de Paris, 1990–1998
+        el: Κλασικό βιολί και θεωρία της μουσικής, Conservatoire du centre de Paris, 1990–1998
+        es: Violín clásico y solfeo, Conservatoire du centre de Paris, 1990–1998
+        de: Klassische Violine und Musiktheorie, Conservatoire du centre de Paris, 1990–1998
+  - type: text
+    title:
+      en: Influences
+      fr: Influences
+      el: Επιρροές
+      es: Influencias
+      de: Einflüsse
+    text:
+      en: Louis Armstrong, Duke Ellington, Frank Zappa, Pixinguinha, Markos Vamvakaris.
+      fr: Louis Armstrong, Duke Ellington, Frank Zappa, Pixinguinha, Márkos Vamvakáris.
+      el: Louis Armstrong, Duke Ellington, Frank Zappa, Pixinguinha, Μάρκος Βαμβακάρης.
+      es: Louis Armstrong, Duke Ellington, Frank Zappa, Pixinguinha, Markos Vamvakaris.
+      de: Louis Armstrong, Duke Ellington, Frank Zappa, Pixinguinha, Markos Vamvakaris.
+  - type: links
+    title:
+      en: Listen and watch
+      fr: À écouter, à voir
+      el: Ακούστε και δείτε
+      es: Escuchar y ver
+      de: Hören und sehen
+    items:
+      # Put the title of a work between asterisks to set it in italics. A label that starts with an
+      # asterisk is put in quotes.
+      - label: "*Ballade pour violonicelle*"
+        detail: YouTube
+        href: https://www.youtube.com/watch?v=l3VtZ_eIq3U
+      - label: Cesar B., *The Queen of Bithynia*
+        links:
+          - name: YouTube
+            href: https://www.youtube.com/watch?v=oC4n3jdDhMg
+          - name: Deezer
+            href: https://www.deezer.com/artist/6955245
+      - label: Slow J, *Biza*
+        detail: YouTube
+        href: https://www.youtube.com/watch?v=YC1NLKTb6H8
+      - label: Mehdi Tayr, *Artiste Fenane*
+        detail: YouTube
+        href: https://www.youtube.com/watch?v=WPfCQyYbcBQ
+      - label: Midnight Ragoo, *Steeplechase Rag*
+        detail: YouTube
+        href: https://www.youtube.com/watch?v=ljXBZUVJnsM
+      - label: Trankilesha
+        links:
+          - name: YouTube
+            href: https://www.youtube.com/@trankilesha
+          - name: Spotify
+            href: https://open.spotify.com/artist/36gugRH36v9Zkf5xQRK5cu
+          - name: AD'HOC
+            href: https://www.adhocmusic.com/trankilesha
+      - label: Kokowumba & Friends, *Tala Kumanima*
+        detail: YouTube
+        href: https://www.youtube.com/watch?v=2ZM70dXNTuk
+      - label: Baklawa Music, *Maghreb Construction*
+        detail: Spotify
+        href: https://open.spotify.com/album/6uEHliPZ0pbxDPoKU7MFIx

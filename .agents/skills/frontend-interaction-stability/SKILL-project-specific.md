@@ -10,10 +10,11 @@ languages).
 
 ## Running
 
-Serve the repository root over HTTP (the self-hosted fonts do not load from `file://`):
+Build the site and serve `dist/` over HTTP on port 8765 (the self-hosted fonts do not load from
+`file://`):
 
 ```bash
-python -m http.server 8765 --bind 127.0.0.1
+npm start
 ```
 
 Then, from the repository root, in a second shell:
@@ -43,3 +44,6 @@ Smallest: 375 × 740 (phone). Largest: 1920 × 1080. Also 1366 × 768, the small
   missing translation and every review language that `ui.sourceLanguages` does not name.
 - Print preview (A4) of each profile in each language: every profile fits on two pages, without a
   blank last page.
+
+`npm run check` runs both on the built site, for every profile in every language; GitHub runs it
+before it publishes (`.github/workflows/publish.yml`).

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * Builds js/basemap.js, the land of the logbook map, from Natural Earth (public domain):
+ * Builds site/js/basemap.js, the land of the logbook map, from Natural Earth (public domain):
  *
  *   node scripts/build-basemap.mjs
  *
@@ -10,15 +10,15 @@
  * Each level is simplified before it is cut along its frames, so that neighbouring levels meet
  * exactly on a frame; the map draws the land in one colour, so the seams do not show.
  *
- * Run it from the repository root, then commit js/basemap.js. scripts/update-logbook.mjs checks
- * every route against this land, so run that one again after a change here.
+ * Run it from the repository root, then commit site/js/basemap.js. The build routes every passage
+ * of the logbook on this land, and routes them again after a change here.
  */
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import mapshaper from "mapshaper";
 
-const OUTPUT = "js/basemap.js";
+const OUTPUT = "site/js/basemap.js";
 const SOURCE = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson";
 const LAYERS = ["ne_10m_land", "ne_10m_minor_islands"];
 
