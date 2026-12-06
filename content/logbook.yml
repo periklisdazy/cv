@@ -29,7 +29,7 @@
 # A new port goes in logbook-points.yml before a route names it. The build says so, with the line
 # to look at, when one is missing.
 
-dates: 2026-12
+- dates: 2026-12
   boat: Pargass
   model: Deouf 43.4
   rig: sloop
