@@ -29,6 +29,23 @@
 # A new port goes in logbook-points.yml before a route names it. The build says so, with the line
 # to look at, when one is missing.
 
+dates: 2026-12
+  boat: Pargass
+  model: Deouf 43.4
+  rig: sloop
+  role: skipper
+  crew: 5
+  miles: 140
+  days: 7
+  nightHours: 0
+  maxGust: 25
+  seaState: slight
+  itinerary: Croisiere data science
+  route: [La Rochelle, Lagos, Gibraltar, Gran Canaria, Guadalupe, Cancun]
+  purpose: travelling
+  rya: Cruising Instructor
+
+
 - dates: 2026-12
   boat: Pargass
   model: Deouf 43.4
