@@ -423,8 +423,8 @@ wide:
           es: Crucero en familia, agosto de 2025, Nomade Aventure
           de: Familientörn, August 2025, Nomade Aventure
         href: https://www.nomade-aventure.com/avis-voyage/produit/croisiere-cyclades-grece/gre69
-  # The passages come from content/logbook.yml, and the map places them with
-  # content/logbook-places.yml. Itineraries and RYA levels stay in English, as he logged them,
+  # The passages come from content/logbook.yml, and the map places them at the points of
+  # content/logbook-points.yml. Itineraries and RYA levels stay in English, as he logged them,
   # and the intro says so. The keys of roles, purposes, rigs and seaStates are the words the
   # passages of logbook.yml use.
   - type: logbook

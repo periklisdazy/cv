@@ -8,7 +8,7 @@ them, without touching any code. GitHub checks every change and publishes the si
 
 | Folder | What it holds | Edit it? |
 | --- | --- | --- |
-| `content/` | The texts (`.yml` files), the logbook (`logbook.yml`) and the places of its map (`logbook-places.yml`) | Yes: this is the CV |
+| `content/` | The texts (`.yml` files), the logbook (`logbook.yml`) and the points of its map (`logbook-points.yml`) | Yes: this is the CV |
 | `site/` | The page itself: `index.html`, the style (`css/site.css`), the code (`js/`), the fonts | Only to change the design |
 | `scripts/` | The build, the checks, the local server | No |
 | `dist/` | The site as built, made by `npm run build` | Never: it is rebuilt each time, and git ignores it |
@@ -215,12 +215,14 @@ duration:
 
 1. In `content/logbook.yml`, copy the first block, from its `- dates:` line to the blank line
    under it, paste it on top, and change it.
-2. If its itinerary is new, add it to `content/logbook-places.yml` (below), with any new port.
+2. If its `route` names a port that is new, add that port to `content/logbook-points.yml`
+   (below).
 3. Commit and push, or watch it with `npm start`.
 
-There is no script to run for the map: the build reads the logbook every time, finds the route of
-a new itinerary by sea, and the page counts the passages, miles, days and night hours itself. If an
-itinerary is missing from `logbook-places.yml`, the build says so, with the line.
+There is no script to run for the map: the build reads the logbook every time, finds the way by
+sea along each route, and the page counts the passages, miles, days and night hours itself. If a
+route names a point missing from `logbook-points.yml`, the build says so, with the line, and
+suggests the name it probably meant.
 
 ### `content/logbook.yml`
 
@@ -239,6 +241,7 @@ One block per passage, the newest first:
   maxGust: 45
   seaState: moderate
   itinerary: Finikas Syros - Lavrio
+  route: [Finikas, between Kea and Kythnos, Lavrio]
   purpose: delivery
 ```
 
@@ -251,45 +254,50 @@ One block per passage, the newest first:
 | `crew` | How many on board, him included |
 | `miles`, `days`, `nightHours`, `maxGust` | Numbers: nautical miles, days, hours sailed at night, strongest gust in knots |
 | `seaState` | `calm`, `smooth`, `slight`, `moderate`, `rough`, `very rough` or `high` |
-| `itinerary` | As the page shows it, in English: `Syros - Aigina`, `Paros weekly cruises` |
+| `itinerary` | The text the page shows, in English: `Syros - Aigina`, `Paros weekly cruises` |
+| `route` | Where the map draws it: points of `logbook-points.yml`, in square brackets (below) |
 | `purpose` | `charter`, `circusTour`, `delivery`, `flotilla`, `bandTour`, `learning`, `regatta`, `teaching` or `travelling` |
 | `rya` | The RYA exam or course the passage counted for, if any |
 
-`dates`, `boat`, `rig`, `role`, `seaState`, `itinerary` and `purpose` are needed; leave out
-the lines you have nothing for. The page sorts the passages by date, but the file reads best kept
-newest first, and the build notes a passage out of order.
+`dates`, `boat`, `rig`, `role`, `seaState`, `itinerary`, `route` and `purpose` are needed;
+leave out the lines you have nothing for. The page sorts the passages by date, but the file reads
+best kept newest first, and the build notes a passage out of order.
 
 A new rig, role, sea state or purpose needs its name in the five languages first, under `rigs`,
 `roles`, `seaStates` or `purposes` in the `logbook` block of `content/sailing.yml`.
 
-### `content/logbook-places.yml`
+### The route of a passage
 
-The map needs to know where each itinerary lies. Under `itineraries`, give each one, written as in
-`logbook.yml`:
+`route` lists points of `content/logbook-points.yml`, written exactly as they are named there:
 
 ```yaml
-itineraries:
-  Paros weekly cruises: Paros                      # a cruise: one point, its home port
-  Syros - Aigina: [Syros, south of Syros, Aegina]  # a passage: its points, in order
+  route: [Paros]                           # a cruise: one point, its home port, where the map draws a disc
+  route: [Lavrio, Agia Anna]               # a passage: its departure and its arrival
+  route: [Syros, south of Syros, Aegina]   # with a waypoint between them
 ```
 
-Each point is named once under `points`, with its latitude and longitude in decimal degrees:
+The build finds the way by sea from each point to the next, round the capes and through the
+straits. When the usual track is not the shortest one, put a waypoint between the ports, such as
+`south of Syros` above. A round trip with stops, such as `[Syros, Naxos, Amorgos, Syros]`, is
+drawn as a loop. Finding a new route takes a moment; the build keeps it in `.cache/` for the next
+time.
+
+If a passage's logged miles are well short of its route by sea, the build prints a note: a point
+is probably wrong. A note does not stop the build.
+
+### `content/logbook-points.yml`
+
+The ports, cruising grounds and waypoints of the map, each named once with its latitude and
+longitude in decimal degrees:
 
 ```yaml
-points:
-  Syros: [37.44, 24.955]
+Syros: [37.44, 24.955]
+south of Syros: [37.345, 24.88]
 ```
 
 To find them, right-click the water just off the harbour in Google Maps: the first line of the menu
-is the latitude and longitude; click it to copy it.
-
-The build finds the way by sea between the points of a passage, round the capes and through the
-straits. When the usual track is not the shortest one, name a waypoint between the ports, such as
-`south of Syros` above. Finding a new route takes a few seconds; the build keeps it in `.cache/` for
-the next time.
-
-If a passage's logged miles are well short of its route by sea, the build prints a note: a port is
-probably wrong. A note does not stop the build.
+is the latitude and longitude; click it to copy it. The name is free; the routes of the logbook use
+it as it is written here.
 
 ## What GitHub does with a change
 

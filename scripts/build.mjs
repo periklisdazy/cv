@@ -48,7 +48,7 @@ export function build({ log = console } = {}) {
   }
   const logbook = readLogbook({
     logbookFile: path.join(CONTENT, "logbook.yml"),
-    placesFile: path.join(CONTENT, "logbook-places.yml"),
+    pointsFile: path.join(CONTENT, "logbook-points.yml"),
     basemapFile: path.join(SITE, "js", "basemap.js"),
     cacheFile: path.join(ROOT, ".cache", "sea-routes.json"),
     labels,

@@ -373,7 +373,7 @@
         ];
       case "route":
         return [
-          h("span", { className: "logbook__route", lang: "en" }, passage.route),
+          h("span", { className: "logbook__route", lang: "en" }, passage.itinerary),
           h("span", { className: "logbook__purpose" }, t(block.purposes[passage.purpose])),
           passage.rya ? h("span", { className: "logbook__rya", lang: "en" }, `RYA ${passage.rya}`) : null,
         ];
@@ -463,7 +463,7 @@
     return h(
       "div",
       { className: "logbook-tip" },
-      h("strong", { className: "logbook-tip__route", lang: "en" }, passage.route),
+      h("strong", { className: "logbook-tip__route", lang: "en" }, passage.itinerary),
       h("span", { className: "logbook-tip__when" }, when.filter(Boolean).join(", ")),
       h(
         "dl",

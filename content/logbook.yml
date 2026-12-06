@@ -14,16 +14,20 @@
 #   nightHours  the hours sailed at night
 #   maxGust     the strongest gust, in knots
 #   seaState    the roughest sea met, such as moderate
-#   itinerary   where it went, in English, as in the paper logbook
+#   itinerary   where it went, as the page shows it: in English, as in the paper logbook
+#   route       where the map draws it: points of logbook-points.yml, written as they are there.
+#               One point for a cruise, its home port: [Paros]. Otherwise the departure, any
+#               waypoint, and the arrival: [Syros, south of Syros, Aegina]; the build finds the
+#               way by sea from each to the next
 #   purpose     why, such as delivery or charter
 #   rya         the RYA exam or course it counted for, if any; leave the line out otherwise
-# dates, boat, rig, role, seaState, itinerary and purpose are needed; the other lines may be left
-# out. The words of rig, role, seaState and purpose are the names of rigs, roles, seaStates and
-# purposes in the logbook block of sailing.yml, which gives them in every language: a new word
-# needs its texts there first.
+# dates, boat, rig, role, seaState, itinerary, route and purpose are needed; the other lines may
+# be left out. The words of rig, role, seaState and purpose are the names of rigs, roles,
+# seaStates and purposes in the logbook block of sailing.yml, which gives them in every language:
+# a new word needs its texts there first.
 #
-# The map finds each itinerary in logbook-places.yml: a new itinerary goes there too, with its
-# ports. The build says so, with the line to look at, when one is missing.
+# A new port goes in logbook-points.yml before a route names it. The build says so, with the line
+# to look at, when one is missing.
 
 - dates: 2026-12
   boat: Pargass
@@ -37,6 +41,7 @@
   maxGust: 25
   seaState: slight
   itinerary: La Rochelle - Cabo Verde
+  route: [La Rochelle, Cabo Verde]
   purpose: travelling
   rya: Cruising Instructor
 
@@ -52,6 +57,7 @@
   maxGust: 25
   seaState: slight
   itinerary: Aigina - Aigina
+  route: [Aegina]
   purpose: learning
   rya: Cruising Instructor
 
@@ -67,6 +73,8 @@
   maxGust: 18
   seaState: slight
   itinerary: Sailing course
+  # A one-day course, sailed out of Nea Peramos; the logbook gives no place for it.
+  route: [Nea Peramos]
   purpose: teaching
 
 - dates: 2026-10
@@ -81,6 +89,7 @@
   maxGust: 15
   seaState: smooth
   itinerary: Circle around Syros
+  route: [Syros]
   purpose: regatta
 
 - dates: 2026-09
@@ -95,6 +104,7 @@
   maxGust: 25
   seaState: slight
   itinerary: Poros weekly cruise
+  route: [Poros]
   purpose: charter
 
 - dates: 2026-09
@@ -109,6 +119,7 @@
   maxGust: 35
   seaState: moderate
   itinerary: Terceira, Azores - Gibraltar
+  route: [Terceira, Gibraltar]
   purpose: delivery
   rya: Yachtmaster Ocean Oral
 
@@ -124,6 +135,7 @@
   maxGust: 38
   seaState: moderate
   itinerary: Syros weekly cruise
+  route: [Syros]
   purpose: charter
 
 - dates: 2026-08
@@ -138,6 +150,7 @@
   maxGust: 38
   seaState: moderate
   itinerary: Aigina weekly cruises
+  route: [Aegina]
   purpose: charter
 
 - dates: 2026-07
@@ -152,6 +165,7 @@
   maxGust: 20
   seaState: smooth
   itinerary: Milina - Limni Evias
+  route: [Milina, Limni]
   purpose: delivery
 
 - dates: 2026-07
@@ -166,6 +180,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Lavrio - Lavrio
+  route: [Lavrio]
   purpose: charter
 
 - dates: 2026-07
@@ -180,6 +195,7 @@
   maxGust: 25
   seaState: slight
   itinerary: Lavrio - Ag. Anna
+  route: [Lavrio, Agia Anna]
   purpose: delivery
 
 - dates: 2026-06
@@ -194,6 +210,7 @@
   maxGust: 10
   seaState: smooth
   itinerary: Aigina - Nea Peramos
+  route: [Aegina, Nea Peramos]
   purpose: delivery
 
 - dates: 2026-06
@@ -208,6 +225,8 @@
   maxGust: 27
   seaState: slight
   itinerary: Syros - Aigina
+  # Round the south of Syros, then through the strait between Kea and Kythnos.
+  route: [Syros, south of Syros, Aegina]
   purpose: delivery
 
 - dates: 2026-05
@@ -222,6 +241,7 @@
   maxGust: 30
   seaState: slight
   itinerary: Corfu - Poros
+  route: [Corfu, Poros]
   purpose: delivery
 
 - dates: 2026-05
@@ -236,6 +256,7 @@
   maxGust: 27
   seaState: slight
   itinerary: Corfu - Corfu
+  route: [Corfu]
   purpose: charter
 
 - dates: 2026-05
@@ -250,6 +271,7 @@
   maxGust: 27
   seaState: moderate
   itinerary: Aigina - Corfu
+  route: [Aegina, Corfu]
   purpose: delivery
   rya: Yachtmaster Ocean theory
 
@@ -265,6 +287,7 @@
   maxGust: 43
   seaState: moderate
   itinerary: Paros weekly cruises
+  route: [Paros]
   purpose: charter
 
 - dates: 2024-10
@@ -279,6 +302,7 @@
   maxGust: 45
   seaState: moderate
   itinerary: Paros - Messina
+  route: [Paros, Messina]
   purpose: delivery
 
 - dates: 2024-10
@@ -293,6 +317,8 @@
   maxGust: 45
   seaState: moderate
   itinerary: Finikas Syros - Lavrio
+  # Out of Syros's south-west coast, through the strait between Kea and Kythnos.
+  route: [Finikas, between Kea and Kythnos, Lavrio]
   purpose: delivery
 
 - dates: 2024-10
@@ -307,6 +333,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Circle around Syros
+  route: [Syros]
   purpose: regatta
 
 - dates: 2024-04 to 2024-10
@@ -321,6 +348,7 @@
   maxGust: 45
   seaState: moderate
   itinerary: Paros weekly cruises
+  route: [Paros]
   purpose: charter
 
 - dates: 2023-09
@@ -335,6 +363,7 @@
   maxGust: 45
   seaState: moderate
   itinerary: Athens - Anafi
+  route: [Athens, Anafi]
   purpose: charter
 
 - dates: 2023-08
@@ -349,6 +378,7 @@
   maxGust: 25
   seaState: slight
   itinerary: Lefkas - Paxos
+  route: [Lefkas, Paxos]
   purpose: circusTour
 
 - dates: 2023-08
@@ -363,6 +393,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Syros Naxos Amorgos Syros
+  route: [Syros]
   purpose: charter
 
 - dates: 2023-07
@@ -377,6 +408,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Paros weekly cruises
+  route: [Paros]
   purpose: charter
 
 - dates: 2023-06
@@ -391,6 +423,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Souda - Palaiochora
+  route: [Souda, Palaiochora]
   purpose: circusTour
 
 - dates: 2022-09
@@ -405,6 +438,7 @@
   maxGust: 25
   seaState: slight
   itinerary: Alonissos - Volos
+  route: [Alonissos, Volos]
   purpose: circusTour
 
 - dates: 2022-08
@@ -419,6 +453,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Sporades Greece
+  route: [Sporades]
   purpose: circusTour
 
 - dates: 2020-08 to 2020-09
@@ -433,6 +468,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Kefalonia, Lefkas, Zante, Greece
+  route: [Ionian islands]
   purpose: circusTour
 
 - dates: 2018-10
@@ -447,6 +483,7 @@
   maxGust: 15
   seaState: smooth
   itinerary: Lefkas - Preveza, Greece
+  route: [Lefkas, Preveza]
   purpose: delivery
 
 - dates: 2018-10
@@ -461,6 +498,7 @@
   maxGust: 15
   seaState: smooth
   itinerary: Lefkas - Preveza, Greece
+  route: [Lefkas, Preveza]
   purpose: delivery
 
 - dates: 2018-10
@@ -475,6 +513,7 @@
   maxGust: 15
   seaState: smooth
   itinerary: Lefkas - Preveza, Greece
+  route: [Lefkas, Preveza]
   purpose: delivery
 
 - dates: 2018-08 to 2018-10
@@ -489,6 +528,7 @@
   maxGust: 40
   seaState: moderate
   itinerary: Kefalonia, Lefkas, Zante, Greece
+  route: [Ionian islands]
   purpose: flotilla
 
 - dates: 2018-08
@@ -503,6 +543,7 @@
   maxGust: 37
   seaState: moderate
   itinerary: Derry, N. Ireland - Cherbourg, France
+  route: [Derry, Cherbourg]
   purpose: bandTour
 
 - dates: 2017-11
@@ -517,6 +558,7 @@
   maxGust: 20
   seaState: moderate
   itinerary: Cruising Lagos Portugal
+  route: [Lagos]
   purpose: learning
   rya: Yachtmaster Offshore CE
 
@@ -532,6 +574,7 @@
   maxGust: 28
   seaState: moderate
   itinerary: Cruising Lagos Portugal
+  route: [Lagos]
   purpose: learning
 
 - dates: 2017-11
@@ -546,6 +589,7 @@
   maxGust: 20
   seaState: moderate
   itinerary: Cruising Lagos Portugal
+  route: [Lagos]
   purpose: learning
 
 - dates: 2017-10
@@ -560,6 +604,7 @@
   maxGust: 12
   seaState: slight
   itinerary: Cruising Lagos Portugal
+  route: [Lagos]
   purpose: learning
   rya: Coastal skipper Practical & Theory
 
@@ -575,6 +620,7 @@
   maxGust: 20
   seaState: slight
   itinerary: Lagos Portugal - Sevilla Spain - Lagos Portugal
+  route: [Lagos]
   purpose: learning
 
 - dates: 2017-03
@@ -589,6 +635,7 @@
   maxGust: 45
   seaState: slight
   itinerary: Cruising Tenerife
+  route: [Tenerife]
   purpose: learning
   rya: Day skipper Theory & Practical
 
@@ -604,6 +651,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: La Habana Cuba - Cancun
+  route: [Havana, Cancun]
   purpose: travelling
 
 - dates: 2016-01
@@ -618,6 +666,7 @@
   maxGust: 30
   seaState: moderate
   itinerary: Guadeloupe - Santiago de Cuba
+  route: [Guadeloupe, Santiago de Cuba]
   purpose: travelling
 
 - dates: 2016-01
@@ -632,6 +681,7 @@
   maxGust: 55
   seaState: rough
   itinerary: Gran Canaria - Guadeloupe
+  route: [Gran Canaria, south of Gran Canaria, trade winds off Cape Verde, trade winds mid-Atlantic, Guadeloupe]
   purpose: travelling
 
 - dates: 2015-12
@@ -646,6 +696,7 @@
   maxGust: 20
   seaState: smooth
   itinerary: Lanzarote - Gran Canaria
+  route: [Lanzarote, Gran Canaria]
   purpose: travelling
 
 - dates: 2015-11
@@ -660,6 +711,7 @@
   maxGust: 41
   seaState: rough
   itinerary: Lisbon - Lanzarote
+  route: [Lisbon, Lanzarote]
   purpose: travelling
 
 - dates: 2015-10
@@ -674,4 +726,6 @@
   maxGust: 35
   seaState: moderate
   itinerary: Vannes - Belle Ile - Groix - Les Glenans - Houat - Hoedic - Le Crouesty - Vannes
+  # A cruise of the islands of South Brittany, out of Vannes and back: its disc lies on their bay.
+  route: [Bay of Quiberon]
   purpose: learning
