@@ -612,7 +612,7 @@
   }
 
   /**
-   * The logbook of js/logbook.js, built from content/logbook.csv: an intro with its totals, the map, and every passage in a table
+   * The logbook of js/logbook.js, built from content/logbook.yml: an intro with its totals, the map, and every passage in a table
    * folded under it, newest first and grouped by year. The summary sits above the table, so that
    * opening it only adds content below the clicked line.
    */

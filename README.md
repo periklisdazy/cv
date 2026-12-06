@@ -8,7 +8,7 @@ them, without touching any code. GitHub checks every change and publishes the si
 
 | Folder | What it holds | Edit it? |
 | --- | --- | --- |
-| `content/` | The texts (`.yml` files), the logbook (`logbook.csv`) and the places of its map (`logbook-places.yml`) | Yes: this is the CV |
+| `content/` | The texts (`.yml` files), the logbook (`logbook.yml`) and the places of its map (`logbook-places.yml`) | Yes: this is the CV |
 | `site/` | The page itself: `index.html`, the style (`css/site.css`), the code (`js/`), the fonts | Only to change the design |
 | `scripts/` | The build, the checks, the local server | No |
 | `dist/` | The site as built, made by `npm run build` | Never: it is rebuilt each time, and git ignores it |
@@ -151,7 +151,7 @@ wide: …         # blocks across both columns, under them (optional)
 | `links` | Pages to listen to or watch | `items` (below) |
 | `references` | People to ask about him | `people`: a list of texts; `note`: how to reach them |
 | `reviews` | Quotes from crews and clients | `intro`; `items` of `originalLanguage` (`en`, `fr`, `es`…), `quote`, `source`, `href` |
-| `logbook` | The map and table of `logbook.csv` | The words around them (see *The logbook*) |
+| `logbook` | The map and table of `logbook.yml` | The words around them (see *The logbook*) |
 
 A row of a `log`; only `title` is required:
 
@@ -198,11 +198,11 @@ that it stays right as passages are added:
 
 ```yaml
 value:
-  logbook: miles      # the column to add up: miles, days, nightHours, crew or maxGust
+  logbook: miles      # the field to add up: miles, days, nightHours, crew or maxGust
   roundTo: 100        # optional: round to the nearest 100
 duration:
   logbook: days
-  where: { role: skipper, purpose: charter }   # only the passages whose columns read so
+  where: { role: skipper, purpose: charter }   # only the passages whose fields read so
   per: 7              # divided by 7: weeks
   unit:
     one: { en: "{count} week", fr: "{count} semaine", el: "{count} εβδομάδα", es: "{count} semana", de: "{count} Woche" }
@@ -211,34 +211,61 @@ duration:
 
 ## The logbook
 
-### `content/logbook.csv`
+### Adding a passage
 
-One passage per line. A spreadsheet (LibreOffice, Excel, Google Sheets: *File*, *Import*) opens and
-saves it as CSV; a text editor works too, with commas between columns and a text holding a comma in
-double quotes.
+1. In `content/logbook.yml`, copy the first block, from its `- dates:` line to the blank line
+   under it, paste it on top, and change it.
+2. If its itinerary is new, add it to `content/logbook-places.yml` (below), with any new port.
+3. Commit and push, or watch it with `npm start`.
 
-| Column | What it holds |
+There is no script to run for the map: the build reads the logbook every time, finds the route of
+a new itinerary by sea, and the page counts the passages, miles, days and night hours itself. If an
+itinerary is missing from `logbook-places.yml`, the build says so, with the line.
+
+### `content/logbook.yml`
+
+One block per passage, the newest first:
+
+```yaml
+- dates: 2024-10
+  boat: Reverence
+  model: JPK39
+  rig: sloop
+  role: crew
+  crew: 5
+  miles: 45
+  days: 1
+  nightHours: 2
+  maxGust: 45
+  seaState: moderate
+  itinerary: Finikas Syros - Lavrio
+  purpose: delivery
+```
+
+| Field | What it holds |
 | --- | --- |
-| `from`, `to` | Year and month: `2024-10`. `to` may stay empty for a passage within one month |
+| `dates` | Year and month: `2024-10`; for a season, its first and last month: `2024-04 to 2024-10` |
 | `boat`, `model` | `Tsiki Tsiki`, `Gin Fizz 40` |
 | `rig` | `sloop`, `ketch` or `catamaran` |
 | `role` | `skipper`, `firstMate` or `crew` |
 | `crew` | How many on board, him included |
-| `miles`, `days`, `night_hours`, `max_gust` | Numbers: nautical miles, days, hours sailed at night, strongest gust in knots |
-| `sea_state` | `calm`, `smooth`, `slight`, `moderate`, `rough`, `very rough` or `high` |
+| `miles`, `days`, `nightHours`, `maxGust` | Numbers: nautical miles, days, hours sailed at night, strongest gust in knots |
+| `seaState` | `calm`, `smooth`, `slight`, `moderate`, `rough`, `very rough` or `high` |
 | `itinerary` | As the page shows it, in English: `Syros - Aigina`, `Paros weekly cruises` |
 | `purpose` | `charter`, `circusTour`, `delivery`, `flotilla`, `bandTour`, `learning`, `regatta`, `teaching` or `travelling` |
-| `rya` | The RYA level of the passage, if any |
+| `rya` | The RYA exam or course the passage counted for, if any |
+
+`dates`, `boat`, `rig`, `role`, `seaState`, `itinerary` and `purpose` are needed; leave out
+the lines you have nothing for. The page sorts the passages by date, but the file reads best kept
+newest first, and the build notes a passage out of order.
 
 A new rig, role, sea state or purpose needs its name in the five languages first, under `rigs`,
 `roles`, `seaStates` or `purposes` in the `logbook` block of `content/sailing.yml`.
 
-The page counts the passages, miles, days and night hours itself: nothing else to update.
-
 ### `content/logbook-places.yml`
 
 The map needs to know where each itinerary lies. Under `itineraries`, give each one, written as in
-`logbook.csv`:
+`logbook.yml`:
 
 ```yaml
 itineraries:

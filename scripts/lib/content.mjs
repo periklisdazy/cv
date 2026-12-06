@@ -9,7 +9,7 @@ import { blocks, boolean, checkTree, choice, dictionary, list, number, record, r
 
 const r = required;
 
-// The logbook columns a count can total.
+// The fields of a logbook passage that a count can total.
 const COUNTABLE = ["miles", "days", "nightHours", "crew", "maxGust"];
 
 const plural = record({ one: r(text), other: r(text) });

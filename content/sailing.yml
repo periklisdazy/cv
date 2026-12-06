@@ -30,7 +30,7 @@ seeking:
   el: "θέσεις σκίπερ: ημερήσιες, εβδομαδιαίες και μακροχρόνιες ναυλώσεις, καθώς και πολιτιστικά ή επιστημονικά προγράμματα."
   es: "puestos de patrón: chárteres de un día, semanales o más largos, y proyectos culturales o científicos."
   de: "Stellen als Skipper: Tages-, Wochen- und längere Charter sowie kulturelle oder wissenschaftliche Projekte."
-# Miles, days and charter weeks are counted from content/logbook.csv, so they follow the logbook.
+# Miles, days and charter weeks are counted from content/logbook.yml, so they follow the logbook.
 figures:
   - value:
       logbook: miles
@@ -423,10 +423,10 @@ wide:
           es: Crucero en familia, agosto de 2025, Nomade Aventure
           de: Familientörn, August 2025, Nomade Aventure
         href: https://www.nomade-aventure.com/avis-voyage/produit/croisiere-cyclades-grece/gre69
-  # The passages come from content/logbook.csv, and the map places them with
+  # The passages come from content/logbook.yml, and the map places them with
   # content/logbook-places.yml. Itineraries and RYA levels stay in English, as he logged them,
   # and the intro says so. The keys of roles, purposes, rigs and seaStates are the words the
-  # columns of logbook.csv use.
+  # passages of logbook.yml use.
   - type: logbook
     title:
       en: Logbook

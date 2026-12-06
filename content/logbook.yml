@@ -1,0 +1,662 @@
+# The sailing logbook, one block per passage, the newest first. The site totals its miles, days
+# and night hours, draws every passage on the map and lists them all in the table under it.
+#
+# A new passage goes on top: copy the first block, from its "- dates:" line, and change it.
+#   dates       the month it took place, such as 2024-10, or the first and last month of a
+#               season, such as 2024-04 to 2024-10
+#   boat        the boat's name
+#   model       its make and model
+#   rig         its rig, such as sloop
+#   role        his role aboard, such as skipper
+#   crew        how many sailed aboard
+#   miles       the nautical miles logged
+#   days        the days aboard
+#   nightHours  the hours sailed at night
+#   maxGust     the strongest gust, in knots
+#   seaState    the roughest sea met, such as moderate
+#   itinerary   where it went, in English, as in the paper logbook
+#   purpose     why, such as delivery or charter
+#   rya         the RYA exam or course it counted for, if any; leave the line out otherwise
+# dates, boat, rig, role, seaState, itinerary and purpose are needed; the other lines may be left
+# out. The words of rig, role, seaState and purpose are the names of rigs, roles, seaStates and
+# purposes in the logbook block of sailing.yml, which gives them in every language: a new word
+# needs its texts there first.
+#
+# The map finds each itinerary in logbook-places.yml: a new itinerary goes there too, with its
+# ports. The build says so, with the line to look at, when one is missing.
+
+- dates: 2026-11
+  boat: Kalamaki
+  model: Cyclades 43.4
+  rig: sloop
+  role: crew
+  crew: 5
+  miles: 70
+  days: 7
+  nightHours: 5
+  maxGust: 25
+  seaState: slight
+  itinerary: Aigina - Aigina
+  purpose: learning
+  rya: Cruising Instructor
+
+- dates: 2026-11
+  boat: Iron Sky
+  model: Oceanis 45
+  rig: sloop
+  role: skipper
+  crew: 5
+  miles: 30
+  days: 1
+  nightHours: 2
+  maxGust: 18
+  seaState: slight
+  itinerary: Sailing course
+  purpose: teaching
+
+- dates: 2026-10
+  boat: Harpy
+  model: Archambault 40RC
+  rig: sloop
+  role: firstMate
+  crew: 6
+  miles: 40
+  days: 2
+  nightHours: 0
+  maxGust: 15
+  seaState: smooth
+  itinerary: Circle around Syros
+  purpose: regatta
+
+- dates: 2026-09
+  boat: Argo
+  model: Gibsea 43
+  rig: sloop
+  role: skipper
+  crew: 5
+  miles: 110
+  days: 7
+  nightHours: 3
+  maxGust: 25
+  seaState: slight
+  itinerary: Poros weekly cruise
+  purpose: charter
+
+- dates: 2026-09
+  boat: Mangareva
+  model: Oceanis 473
+  rig: sloop
+  role: firstMate
+  crew: 7
+  miles: 1070
+  days: 8
+  nightHours: 74
+  maxGust: 35
+  seaState: moderate
+  itinerary: Azores - Gibraltar
+  purpose: delivery
+  rya: Yachtmaster Ocean Oral
+
+- dates: 2026-08
+  boat: Seanest
+  model: Sun Odyssey 42i
+  rig: sloop
+  role: skipper
+  crew: 4
+  miles: 120
+  days: 7
+  nightHours: 0
+  maxGust: 38
+  seaState: moderate
+  itinerary: Syros weekly cruise
+  purpose: charter
+
+- dates: 2026-08
+  boat: Argo
+  model: Gibsea 43
+  rig: sloop
+  role: skipper
+  crew: 6
+  miles: 330
+  days: 21
+  nightHours: 0
+  maxGust: 38
+  seaState: moderate
+  itinerary: Aigina weekly cruises
+  purpose: charter
+
+- dates: 2026-07
+  boat: Tikitas
+  model: Gibsea 96
+  rig: sloop
+  role: skipper
+  crew: 5
+  miles: 70
+  days: 1
+  nightHours: 0
+  maxGust: 20
+  seaState: smooth
+  itinerary: Milina - Limni Evias
+  purpose: delivery
+
+- dates: 2026-07
+  boat: Andromeda
+  model: Hanse 508
+  rig: sloop
+  role: skipper
+  crew: 3
+  miles: 100
+  days: 5
+  nightHours: 0
+  maxGust: 30
+  seaState: moderate
+  itinerary: Lavrio - Lavrio
+  purpose: charter
+
+- dates: 2026-07
+  boat: Drunken Sailor
+  model: 560 Grand Large
+  rig: sloop
+  role: skipper
+  crew: 2
+  miles: 120
+  days: 1
+  nightHours: 4
+  maxGust: 25
+  seaState: slight
+  itinerary: Lavrio - Ag. Anna
+  purpose: delivery
+
+- dates: 2026-06
+  boat: Pretty Woman
+  model: Sun Odyssey 45
+  rig: sloop
+  role: skipper
+  crew: 2
+  miles: 20
+  days: 1
+  nightHours: 0
+  maxGust: 10
+  seaState: smooth
+  itinerary: Aigina - Nea Peramos
+  purpose: delivery
+
+- dates: 2026-06
+  boat: Vahina
+  model: Atoll 37
+  rig: sloop
+  role: skipper
+  crew: 2
+  miles: 85
+  days: 2
+  nightHours: 0
+  maxGust: 27
+  seaState: slight
+  itinerary: Syros - Aigina
+  purpose: delivery
+
+- dates: 2026-05
+  boat: Argo
+  model: Gibsea 43
+  rig: sloop
+  role: skipper
+  crew: 2
+  miles: 386
+  days: 3
+  nightHours: 24
+  maxGust: 30
+  seaState: slight
+  itinerary: Corfu - Poros
+  purpose: delivery
+
+- dates: 2026-05
+  boat: Argo
+  model: Gibsea 43
+  rig: sloop
+  role: skipper
+  crew: 6
+  miles: 90
+  days: 7
+  nightHours: 0
+  maxGust: 27
+  seaState: slight
+  itinerary: Corfu - Corfu
+  purpose: charter
+
+- dates: 2026-05
+  boat: Argo
+  model: Gibsea 43
+  rig: sloop
+  role: skipper
+  crew: 2
+  miles: 386
+  days: 6
+  nightHours: 17
+  maxGust: 27
+  seaState: moderate
+  itinerary: Aigina - Corfu
+  purpose: delivery
+  rya: Yachtmaster Ocean theory
+
+- dates: 2025-04 to 2025-10
+  boat: Chloe
+  model: Gibsea 126
+  rig: sloop
+  role: skipper
+  crew: 6
+  miles: 1920
+  days: 112
+  nightHours: 0
+  maxGust: 43
+  seaState: moderate
+  itinerary: Paros weekly cruises
+  purpose: charter
+
+- dates: 2024-10
+  boat: Venus
+  model: One off 62ft aluminium
+  rig: sloop
+  role: firstMate
+  crew: 6
+  miles: 600
+  days: 7
+  nightHours: 50
+  maxGust: 45
+  seaState: moderate
+  itinerary: Paros - Messina
+  purpose: delivery
+
+- dates: 2024-10
+  boat: Reverence
+  model: JPK39
+  rig: sloop
+  role: crew
+  crew: 5
+  miles: 45
+  days: 1
+  nightHours: 2
+  maxGust: 45
+  seaState: moderate
+  itinerary: Finikas Syros - Lavrio
+  purpose: delivery
+
+- dates: 2024-10
+  boat: X
+  model: IMX 38
+  rig: sloop
+  role: firstMate
+  crew: 6
+  miles: 60
+  days: 2
+  nightHours: 0
+  maxGust: 30
+  seaState: moderate
+  itinerary: Circle around Syros
+  purpose: regatta
+
+- dates: 2024-04 to 2024-10
+  boat: Jonathan
+  model: Gibsea 126
+  rig: sloop
+  role: skipper
+  crew: 8
+  miles: 2780
+  days: 140
+  nightHours: 0
+  maxGust: 45
+  seaState: moderate
+  itinerary: Paros weekly cruises
+  purpose: charter
+
+- dates: 2023-09
+  boat: Aria
+  model: Lagoon 42
+  rig: catamaran
+  role: firstMate
+  crew: 2
+  miles: 150
+  days: 3
+  nightHours: 12
+  maxGust: 45
+  seaState: moderate
+  itinerary: Athens - Anafi
+  purpose: charter
+
+- dates: 2023-08
+  boat: Tikitas
+  model: Gibsea 96
+  rig: sloop
+  role: firstMate
+  crew: 3
+  miles: 70
+  days: 7
+  nightHours: 0
+  maxGust: 25
+  seaState: slight
+  itinerary: Lefkas - Paxos
+  purpose: circusTour
+
+- dates: 2023-08
+  boat: Tsiki Tsiki
+  model: Gin Fizz 40
+  rig: ketch
+  role: skipper
+  crew: 9
+  miles: 166
+  days: 7
+  nightHours: 8
+  maxGust: 30
+  seaState: moderate
+  itinerary: Syros Naxos Amorgos Syros
+  purpose: charter
+
+- dates: 2023-07
+  boat: Jonathan
+  model: Gibsea 126
+  rig: sloop
+  role: skipper
+  crew: 6
+  miles: 560
+  days: 28
+  nightHours: 0
+  maxGust: 30
+  seaState: moderate
+  itinerary: Paros weekly cruises
+  purpose: charter
+
+- dates: 2023-06
+  boat: Sourloulou
+  model: Carter 33
+  rig: sloop
+  role: skipper
+  crew: 3
+  miles: 100
+  days: 7
+  nightHours: 8
+  maxGust: 30
+  seaState: moderate
+  itinerary: Souda - Palaiochora
+  purpose: circusTour
+
+- dates: 2022-09
+  boat: Esperantos
+  model: 42 ft one off plywood epoxy cat
+  rig: catamaran
+  role: skipper
+  crew: 9
+  miles: 100
+  days: 7
+  nightHours: 0
+  maxGust: 25
+  seaState: slight
+  itinerary: Alonissos - Volos
+  purpose: circusTour
+
+- dates: 2022-08
+  boat: Valkirie
+  model: Unknown
+  rig: sloop
+  role: skipper
+  crew: 3
+  miles: 150
+  days: 30
+  nightHours: 0
+  maxGust: 30
+  seaState: moderate
+  itinerary: Sporades Greece
+  purpose: circusTour
+
+- dates: 2020-08 to 2020-09
+  boat: Utopia
+  model: Olympic 42
+  rig: ketch
+  role: skipper
+  crew: 7
+  miles: 300
+  days: 60
+  nightHours: 10
+  maxGust: 30
+  seaState: moderate
+  itinerary: Kefalonia, Lefkas, Zante, Greece
+  purpose: circusTour
+
+- dates: 2018-10
+  boat: Ageras
+  model: Elan 380
+  rig: sloop
+  role: skipper
+  crew: 1
+  miles: 40
+  days: 1
+  nightHours: 0
+  maxGust: 15
+  seaState: smooth
+  itinerary: Lefkas - Preveza, Greece
+  purpose: delivery
+
+- dates: 2018-10
+  boat: Argo
+  model: Elan 340
+  rig: sloop
+  role: skipper
+  crew: 1
+  miles: 40
+  days: 1
+  nightHours: 0
+  maxGust: 15
+  seaState: smooth
+  itinerary: Lefkas - Preveza, Greece
+  purpose: delivery
+
+- dates: 2018-10
+  boat: Naftaki
+  model: Elan 340
+  rig: sloop
+  role: skipper
+  crew: 1
+  miles: 40
+  days: 1
+  nightHours: 0
+  maxGust: 15
+  seaState: smooth
+  itinerary: Lefkas - Preveza, Greece
+  purpose: delivery
+
+- dates: 2018-08 to 2018-10
+  boat: Armenistis
+  model: Apollo 12 plus
+  rig: sloop
+  role: skipper
+  crew: 3
+  miles: 560
+  days: 56
+  nightHours: 0
+  maxGust: 40
+  seaState: moderate
+  itinerary: Kefalonia, Lefkas, Zante, Greece
+  purpose: flotilla
+
+- dates: 2018-08
+  boat: Honky Tonk
+  model: Punch 12.5
+  rig: catamaran
+  role: firstMate
+  crew: 7
+  miles: 670
+  days: 17
+  nightHours: 84
+  maxGust: 37
+  seaState: moderate
+  itinerary: Derry, N. Ireland - Cherbourg, France
+  purpose: bandTour
+
+- dates: 2017-11
+  boat: Annecy
+  model: Sun Odyssey 37
+  rig: sloop
+  role: crew
+  crew: 5
+  miles: 60
+  days: 6
+  nightHours: 2
+  maxGust: 20
+  seaState: moderate
+  itinerary: Cruising Lagos Portugal
+  purpose: learning
+  rya: Yachtmaster Offshore CE
+
+- dates: 2017-11
+  boat: Firefly
+  model: X35
+  rig: sloop
+  role: crew
+  crew: 4
+  miles: 120
+  days: 6
+  nightHours: 4
+  maxGust: 28
+  seaState: moderate
+  itinerary: Cruising Lagos Portugal
+  purpose: learning
+
+- dates: 2017-11
+  boat: Annecy
+  model: Sun Odyssey 37
+  rig: sloop
+  role: crew
+  crew: 4
+  miles: 100
+  days: 5
+  nightHours: 4
+  maxGust: 20
+  seaState: moderate
+  itinerary: Cruising Lagos Portugal
+  purpose: learning
+
+- dates: 2017-10
+  boat: Annecy
+  model: Sun Odyssey 37
+  rig: sloop
+  role: crew
+  crew: 5
+  miles: 80
+  days: 5
+  nightHours: 4
+  maxGust: 12
+  seaState: slight
+  itinerary: Cruising Lagos Portugal
+  purpose: learning
+  rya: Coastal skipper Practical & Theory
+
+- dates: 2017-09
+  boat: Xenia
+  model: X43
+  rig: sloop
+  role: crew
+  crew: 4
+  miles: 320
+  days: 7
+  nightHours: 12
+  maxGust: 20
+  seaState: slight
+  itinerary: Lagos Portugal - Sevilla Spain - Lagos Portugal
+  purpose: learning
+
+- dates: 2017-03
+  boat: Fred
+  model: First 50
+  rig: sloop
+  role: crew
+  crew: 5
+  miles: 135
+  days: 6
+  nightHours: 4
+  maxGust: 45
+  seaState: slight
+  itinerary: Cruising Tenerife
+  purpose: learning
+  rya: Day skipper Theory & Practical
+
+- dates: 2016-02
+  boat: Casique
+  model: Hunter 28
+  rig: sloop
+  role: firstMate
+  crew: 4
+  miles: 320
+  days: 3
+  nightHours: 24
+  maxGust: 30
+  seaState: moderate
+  itinerary: La Habana Cuba - Cancun
+  purpose: travelling
+
+- dates: 2016-01
+  boat: Borderline
+  model: Groupama 46
+  rig: ketch
+  role: firstMate
+  crew: 4
+  miles: 950
+  days: 7
+  nightHours: 72
+  maxGust: 30
+  seaState: moderate
+  itinerary: Guadeloupe - Santiago de Cuba
+  purpose: travelling
+
+- dates: 2016-01
+  boat: Zam Zam
+  model: Outborn 44
+  rig: sloop
+  role: firstMate
+  crew: 4
+  miles: 3010
+  days: 25
+  nightHours: 288
+  maxGust: 55
+  seaState: rough
+  itinerary: Gran Canaria - Guadeloupe
+  purpose: travelling
+
+- dates: 2015-12
+  boat: Tarantella
+  model: Opal 46
+  rig: ketch
+  role: crew
+  crew: 6
+  miles: 130
+  days: 1
+  nightHours: 12
+  maxGust: 20
+  seaState: smooth
+  itinerary: Lanzarote - Gran Canaria
+  purpose: travelling
+
+- dates: 2015-11
+  boat: Sophia
+  model: Monsun 31
+  rig: sloop
+  role: firstMate
+  crew: 3
+  miles: 860
+  days: 9
+  nightHours: 48
+  maxGust: 41
+  seaState: rough
+  itinerary: Lisbon - Lanzarote
+  purpose: travelling
+
+- dates: 2015-10
+  boat: Gasparée II
+  model: First 31
+  rig: sloop
+  role: crew
+  crew: 6
+  miles: 135
+  days: 6
+  nightHours: 4
+  maxGust: 35
+  seaState: moderate
+  itinerary: Vannes - Belle Ile - Groix - Les Glenans - Houat - Hoedic - Le Crouesty - Vannes
+  purpose: learning

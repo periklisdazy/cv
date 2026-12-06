@@ -1,5 +1,5 @@
 /*
- * The sailing logbook: content/logbook.csv, one passage per line, placed on the map by
+ * The sailing logbook: content/logbook.yml, one block per passage, placed on the map by
  * content/logbook-places.yml. Every passage between two ports is routed by sea on the land of
  * site/js/basemap.js (scripts/sea-routes.mjs); a cruise is drawn as a disc on its home port.
  *
@@ -7,62 +7,62 @@
  * builds, keyed by their points and the basemap they were found on.
  */
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { isMap, isScalar, isSeq } from "yaml";
 import { parseFile } from "./content.mjs";
+import { checkTree, list, number, record, required, string, withCheck } from "./schema.mjs";
 import { landProblems, loadLand, routeLength, seaRoute } from "../sea-routes.mjs";
 
-const COLUMNS = ["from", "to", "boat", "model", "rig", "role", "crew", "miles", "days", "night_hours", "max_gust", "sea_state", "itinerary", "purpose", "rya"];
-const REQUIRED = ["from", "boat", "rig", "role", "sea_state", "itinerary", "purpose"];
-const NUMBERS = { crew: "crew", miles: "miles", days: "days", night_hours: "nightHours", max_gust: "maxGust" };
-// The columns whose words are keys of the logbook block of the sailing profile, which names them on the page.
-const CODES = { rig: "rigs", role: "roles", sea_state: "seaStates", purpose: "purposes" };
+// "2024-10", or "2024-04 to 2024-10" for a season.
+const DATES = /^(\d{4})-(\d{2})(?:\s+to\s+(\d{4})-(\d{2}))?$/;
 // A passage shorter than this from start to end is a cruise.
 const MIN_PASSAGE_NM = 5;
 // A passage logged this much shorter than the way by sea between its ports gets a note.
 const SHORT_LOG_RATIO = 0.85;
 
-/** RFC 4180 CSV: quoted fields may hold commas, line breaks and doubled quotes. Lines are 1-based. */
-function parseCsv(text) {
-  const rows = [];
-  let row = [];
-  let field = "";
-  let quoted = false;
-  let line = 1;
-  let rowLine = 1;
-  for (let index = 0; index < text.length; index += 1) {
-    const char = text[index];
-    if (quoted) {
-      if (char === '"' && text[index + 1] === '"') {
-        field += '"';
-        index += 1;
-      } else if (char === '"') {
-        quoted = false;
-      } else {
-        if (char === "\n") line += 1;
-        field += char;
-      }
-    } else if (char === '"') {
-      quoted = true;
-    } else if (char === ",") {
-      row.push(field);
-      field = "";
-    } else if (char === "\n" || char === "\r") {
-      if (char === "\r" && text[index + 1] === "\n") index += 1;
-      row.push(field);
-      rows.push({ line: rowLine, cells: row });
-      line += 1;
-      rowLine = line;
-      row = [];
-      field = "";
-    } else {
-      field += char;
-    }
-  }
-  if (field || row.length) rows.push({ line: rowLine, cells: [...row, field] });
-  return rows;
+const monthIndex = ([year, month]) => year * 12 + month;
+
+/** The first and last month of a dates field, as [year, month] pairs, or a message saying what is wrong. */
+function readDates(value) {
+  const match = DATES.exec(value.trim());
+  if (!match) return `"${value}" should be a month, such as 2024-10, or the first and last month of a season, such as 2024-04 to 2024-10`;
+  const from = [Number(match[1]), Number(match[2])];
+  const to = match[3] ? [Number(match[3]), Number(match[4])] : from;
+  if ([from, to].some(([, month]) => month < 1 || month > 12)) return `"${value}": a month runs from 01 to 12`;
+  if (monthIndex(to) < monthIndex(from)) return `"${value}" ends before it starts`;
+  return { from, to };
 }
+
+// A word of the logbook block of the sailing profile, which names it on the page in every language.
+const word = (group) =>
+  withCheck(required(string), (value, report, { labels }) => {
+    const known = labels?.[group];
+    if (known && !(value in known)) report(`"${value}" is not one of ${Object.keys(known).join(", ")}; a new one needs its texts under ${group} in the logbook block of content/sailing.yml`);
+  });
+const count = withCheck(number, (value, report) => value >= 0 || report("should not be negative"));
+
+const PASSAGE = record({
+  dates: required(
+    withCheck(string, (value, report) => {
+      const dates = readDates(value);
+      if (typeof dates === "string") report(dates);
+    })
+  ),
+  boat: required(string),
+  model: string,
+  rig: word("rigs"),
+  role: word("roles"),
+  crew: count,
+  miles: count,
+  days: count,
+  nightHours: count,
+  maxGust: count,
+  seaState: word("seaStates"),
+  itinerary: required(string),
+  purpose: word("purposes"),
+  rya: string,
+});
 
 const clean = (value) => (value || "").replace(/\s+/g, " ").trim();
 const itineraryKey = (value) => clean(value).toLowerCase();
@@ -79,7 +79,7 @@ function readPlaces(file, problems) {
   const pointsNode = doc.get("points", true);
   const itinerariesNode = doc.get("itineraries", true);
   if (!isMap(pointsNode)) problems.error(file, undefined, "needs a `points` map: a name, a colon, then [latitude, longitude]");
-  if (!isMap(itinerariesNode)) problems.error(file, undefined, "needs an `itineraries` map: an itinerary of logbook.csv, a colon, then its places");
+  if (!isMap(itinerariesNode)) problems.error(file, undefined, "needs an `itineraries` map: an itinerary of logbook.yml, a colon, then its places");
   if (!isMap(pointsNode) || !isMap(itinerariesNode)) return null;
 
   for (const pair of pointsNode.items) {
@@ -122,74 +122,51 @@ function loadCache(file, basemapHash) {
 const round = (position) => position.map((value) => Math.round(value * 1000) / 1000);
 
 /**
- * Reads the logbook and returns { passages } for js/logbook.js, routes found; labels holds the
- * logbook block of the profiles (roles, purposes, rigs, seaStates), whose keys are the words the
- * columns may use.
+ * Reads the logbook and returns { passages } for js/logbook.js, oldest first and routes found;
+ * labels holds the logbook block of the profiles (roles, purposes, rigs, seaStates), whose keys
+ * are the words the passages may use.
  */
-export function readLogbook({ csvFile, placesFile, basemapFile, cacheFile, labels, problems }) {
-  if (!existsSync(csvFile)) {
-    problems.error(csvFile, undefined, "is missing");
-    return null;
-  }
+export function readLogbook({ logbookFile, placesFile, basemapFile, cacheFile, labels, problems }) {
   const places = readPlaces(placesFile, problems);
-  const rows = parseCsv(readFileSync(csvFile, "utf-8").replace(/^﻿/, ""));
-  if (rows.length === 0) {
-    problems.error(csvFile, undefined, "is empty: its first line names the columns");
-    return null;
-  }
-  const header = rows[0].cells.map((cell) => clean(cell).toLowerCase());
-  const at = {};
-  for (const column of COLUMNS) {
-    const index = header.indexOf(column);
-    if (index < 0) problems.error(csvFile, 1, `no "${column}" column; the columns are ${COLUMNS.join(", ")}`);
-    at[column] = index;
-  }
-  for (const name of header) if (name && !COLUMNS.includes(name)) problems.error(csvFile, 1, `unknown column "${name}"; the columns are ${COLUMNS.join(", ")}`);
-  if (Object.values(at).some((index) => index < 0)) return null;
+  const parsed = parseFile(logbookFile, problems);
+  if (!parsed) return null;
+  const { doc, lineCounter } = parsed;
+  const lineOf = (node) => (node?.range ? lineCounter.linePos(node.range[0]).line : undefined);
+  const values = checkTree(list(PASSAGE, { min: 1 }), doc.contents, { file: logbookFile, lineCounter, problems, context: { languages: [], labels } });
+  if (!values) return null;
 
+  // The file runs newest first; the passages go to the page oldest first, as they were sailed.
   const passages = [];
-  for (const { line, cells } of rows.slice(1)) {
-    if (cells.every((cell) => clean(cell) === "")) continue;
-    const get = (column) => clean(cells[at[column]]);
-    const fail = (message) => problems.error(csvFile, line, message);
-
-    for (const column of REQUIRED) if (!get(column)) fail(`no ${column}`);
-    const month = (column) => {
-      const value = get(column);
-      const match = /^(\d{4})-(\d{2})$/.exec(value);
-      if (!match || Number(match[2]) < 1 || Number(match[2]) > 12) {
-        if (value) fail(`${column} "${value}" should be a year and a month, such as 2024-10`);
-        return null;
-      }
-      return [Number(match[1]), Number(match[2])];
+  values.forEach((value, index) => {
+    const node = doc.contents.items[index];
+    const line = lineOf(node);
+    // A passage checkTree found wrong is left out; its errors stop the build.
+    const dates = typeof value?.dates === "string" ? readDates(value.dates) : null;
+    if (!dates || typeof dates === "string") return;
+    const passage = {
+      boat: value.boat ?? "",
+      model: value.model ?? "",
+      rig: value.rig ?? "",
+      role: value.role ?? "",
+      crew: value.crew ?? null,
+      miles: value.miles ?? null,
+      days: value.days ?? null,
+      nightHours: value.nightHours ?? null,
+      maxGust: value.maxGust ?? null,
+      seaState: value.seaState ?? "",
+      from: dates.from,
+      to: dates.to,
+      route: clean(value.itinerary),
+      purpose: value.purpose ?? "",
+      rya: value.rya ?? "",
     };
-    const from = month("from");
-    const to = get("to") ? month("to") : from;
-    if (from && to && to[0] * 12 + to[1] < from[0] * 12 + from[1]) fail(`ends (${get("to")}) before it starts (${get("from")})`);
-
-    const passage = { boat: get("boat"), model: get("model"), rig: get("rig"), role: get("role") };
-    for (const [column, field] of Object.entries(NUMBERS)) {
-      const value = get(column);
-      if (value && !/^\d+(\.\d+)?$/.test(value)) fail(`${column} "${value}" is not a number`);
-      passage[field] = value && /^\d+(\.\d+)?$/.test(value) ? Number(value) : null;
+    const above = passages.at(-1);
+    if (above && monthIndex(passage.from) > monthIndex(above.passage.from)) {
+      problems.note(logbookFile, line, `starts after the passage above it (line ${above.line}): the logbook runs newest first`);
     }
-    passage.seaState = get("sea_state");
-    passage.from = from;
-    passage.to = to;
-    passage.route = get("itinerary");
-    passage.purpose = get("purpose");
-    passage.rya = get("rya");
-
-    for (const [column, group] of Object.entries(CODES)) {
-      const value = get(column);
-      const known = labels?.[group];
-      if (value && known && !(value in known)) {
-        fail(`${column} "${value}" is not one of ${Object.keys(known).join(", ")}; a new one needs its name under ${group} in the logbook block of content/sailing.yml`);
-      }
-    }
-    passages.push({ passage, line });
-  }
-  if (passages.length === 0) problems.error(csvFile, undefined, "has no passage");
+    passages.push({ passage, line, itineraryLine: lineOf(isMap(node) ? node.get("itinerary", true) : node) ?? line });
+  });
+  passages.reverse().sort((a, b) => monthIndex(a.passage.from) - monthIndex(b.passage.from));
   if (!places) return null;
 
   const land = loadLand(basemapFile);
@@ -203,7 +180,7 @@ export function readLogbook({ csvFile, placesFile, basemapFile, cacheFile, label
     const place = places.itineraries.get(key);
     if (!place) {
       problems.error(
-        csvFile,
+        logbookFile,
         line,
         `the itinerary "${name}" is not in ${path.basename(placesFile)}; add it under itineraries, as "${name}: <home port>" for a cruise or "${name}: [<from>, <to>]" for a passage`
       );
@@ -249,12 +226,12 @@ export function readLogbook({ csvFile, placesFile, basemapFile, cacheFile, label
     return result;
   }
 
-  for (const { passage, line } of passages) {
+  for (const { passage, itineraryLine } of passages) {
     if (!passage.route) continue;
-    passage.track = track(passage.route, line);
+    passage.track = track(passage.route, itineraryLine);
     const shortest = passage.track?.route && routeLength(passage.track.route);
     if (shortest && passage.miles && passage.miles < shortest * SHORT_LOG_RATIO) {
-      problems.note(csvFile, line, `"${passage.route}": ${passage.miles} nm logged, ${Math.round(shortest)} nm by the shortest way between its ports in ${path.basename(placesFile)}; check them`);
+      problems.note(logbookFile, itineraryLine, `"${passage.route}": ${passage.miles} nm logged, ${Math.round(shortest)} nm by the shortest way between its ports in ${path.basename(placesFile)}; check them`);
     }
   }
 

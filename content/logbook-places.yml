@@ -1,9 +1,9 @@
-# Where the itineraries of content/logbook.csv lie, for the map of the logbook.
+# Where the itineraries of content/logbook.yml lie, for the map of the logbook.
 #
 # `points` names the ports, cruising grounds and waypoints, with their [latitude, longitude] in
 # decimal degrees. A port is taken in the harbour's water, off the quay.
 #
-# `itineraries` gives each itinerary of logbook.csv, written as it is there:
+# `itineraries` gives each itinerary of logbook.yml, written as it is there:
 #   - one point for a cruise, that starts and ends in the same port or names a cruising area: the
 #     map draws a disc on that home port;
 #   - a list of points for a passage, from port to port: the build finds the way by sea between
